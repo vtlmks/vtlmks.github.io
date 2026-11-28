@@ -1,0 +1,10 @@
+--- a/mknes_cpu_core.inc
++++ b/mknes_cpu_core.inc
+@@ -106,6 +106,7 @@
+ 	} \
+ 	\
+ 	uint8_t cpu_next_op = memory_read(pc++); \
++	TAIL_JUMP_PROBE(cpu_next_op); \
+ 	__attribute__((musttail)) return OPLUT[cpu_next_op](pc, cycles)
+ 
+ #define JAM_NEXT_OP() NEXT_OP()

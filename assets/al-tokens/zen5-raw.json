@@ -1,0 +1,2612 @@
+{
+  "metadata": {
+    "arch": "zen5",
+    "model": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "cpu": 9,
+    "controller": 11,
+    "boost": "1",
+    "governor": "performance",
+    "assembler": "GNU assembler (GNU Binutils) 2.47",
+    "kernel": "7.3.4-arch1-1",
+    "scheduling": "SCHED_OTHER",
+    "coverage_percent": 100,
+    "rounds": 3,
+    "siblings": "9,25",
+    "microcode": "0xb404023",
+    "perf": "perf version 7.3.6-1"
+  },
+  "samples": [
+    {
+      "round": 1,
+      "variant": "chains",
+      "input": 1,
+      "iterations": 1000000,
+      "groups": [
+        {
+          "cycles:u": 384000735,
+          "instructions:u": 130000028,
+          "rc1:u": 129000416,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2942998205,
+          "r1af:u": 367749647
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "chains",
+      "input": 2,
+      "iterations": 1000000,
+      "groups": [
+        {
+          "cycles:u": 192001314,
+          "instructions:u": 130000030,
+          "rc1:u": 129000423,
+          "r1ae:u": 0,
+          "r100001ea0:u": 1406998175,
+          "r1af:u": 175749766
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "chains",
+      "input": 4,
+      "iterations": 1000000,
+      "groups": [
+        {
+          "cycles:u": 96002124,
+          "instructions:u": 130000035,
+          "rc1:u": 129000752,
+          "r1ae:u": 0,
+          "r100001ea0:u": 638998884,
+          "r1af:u": 79749863
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "chains",
+      "input": 8,
+      "iterations": 1000000,
+      "groups": [
+        {
+          "cycles:u": 48003580,
+          "instructions:u": 130000042,
+          "rc1:u": 129000410,
+          "r1ae:u": 0,
+          "r100001ea0:u": 254999504,
+          "r1af:u": 31749936
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 0,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255977850,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4174193,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 0,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255948394,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4296555,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 32,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255787629,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4299243,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 32,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 250858832,
+          "instructions:u": 27400023,
+          "rc1:u": 35600398,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2564643,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 64,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255937041,
+          "instructions:u": 27400023,
+          "rc1:u": 35600398,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4254387,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 64,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 257107542,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 6194033,
+          "r1af:u": 600000
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 72,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255614667,
+          "instructions:u": 27400023,
+          "rc1:u": 35600373,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4338849,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 72,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256254080,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 9658273,
+          "r1af:u": 1800000
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 76,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256334233,
+          "instructions:u": 27400023,
+          "rc1:u": 35600409,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4301721,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 76,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256889320,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 14996481,
+          "r1af:u": 3200000
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 80,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255619312,
+          "instructions:u": 27400023,
+          "rc1:u": 35600398,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4136829,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 80,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 242942008,
+          "instructions:u": 27400023,
+          "rc1:u": 35600370,
+          "r1ae:u": 0,
+          "r100001ea0:u": 30410513,
+          "r1af:u": 7800000
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 81,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255815210,
+          "instructions:u": 27400023,
+          "rc1:u": 35600395,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4159719,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 81,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255929793,
+          "instructions:u": 27400023,
+          "rc1:u": 35600409,
+          "r1ae:u": 0,
+          "r100001ea0:u": 67906993,
+          "r1af:u": 17800000
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 82,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255817917,
+          "instructions:u": 27400023,
+          "rc1:u": 35600392,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4319151,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 82,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 257511775,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 68958547,
+          "r1af:u": 17800000
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 83,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255991436,
+          "instructions:u": 27400023,
+          "rc1:u": 35600404,
+          "r1ae:u": 0,
+          "r100001ea0:u": 3387297,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 83,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 246645690,
+          "instructions:u": 27400023,
+          "rc1:u": 35600404,
+          "r1ae:u": 0,
+          "r100001ea0:u": 355245405,
+          "r1af:u": 87574704
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 84,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 249415107,
+          "instructions:u": 27400023,
+          "rc1:u": 35600409,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2373375,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 84,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 261144436,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 360660035,
+          "r1af:u": 89042297
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 85,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 244123049,
+          "instructions:u": 27400024,
+          "rc1:u": 35600715,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4891732,
+          "r1af:u": 33
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 85,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 259220724,
+          "instructions:u": 27400023,
+          "rc1:u": 35600377,
+          "r1ae:u": 0,
+          "r100001ea0:u": 354660351,
+          "r1af:u": 87566778
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 86,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 263551174,
+          "instructions:u": 27400023,
+          "rc1:u": 35600404,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2599629,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 86,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 259065130,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 354545077,
+          "r1af:u": 87560860
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 87,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 250302619,
+          "instructions:u": 27400023,
+          "rc1:u": 35600387,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2362623,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 87,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 322785572,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 293278654,
+          "r1af:u": 97159547
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 88,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 243891339,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 5022525,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 88,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 344306877,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 301513981,
+          "r1af:u": 99904656
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 89,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 243825222,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4878759,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 89,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 322272759,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 269079542,
+          "r1af:u": 89093166
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 90,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 248933574,
+          "instructions:u": 27400023,
+          "rc1:u": 35600398,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2281185,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 90,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 320221233,
+          "instructions:u": 27400023,
+          "rc1:u": 35600392,
+          "r1ae:u": 0,
+          "r100001ea0:u": 265780720,
+          "r1af:u": 87993569
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 91,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255741231,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4144767,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 91,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 322422860,
+          "instructions:u": 27400023,
+          "rc1:u": 35600392,
+          "r1ae:u": 0,
+          "r100001ea0:u": 359136349,
+          "r1af:u": 89484084
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 92,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 249200320,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2374089,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 92,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 322597875,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 384898517,
+          "r1af:u": 95924626
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 93,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 269166093,
+          "instructions:u": 27400023,
+          "rc1:u": 35600409,
+          "r1ae:u": 0,
+          "r100001ea0:u": 6599625,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 93,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 320541549,
+          "instructions:u": 27400023,
+          "rc1:u": 35600410,
+          "r1ae:u": 0,
+          "r100001ea0:u": 354034253,
+          "r1af:u": 88208560
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 94,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 257103924,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4133427,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 94,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 324029644,
+          "instructions:u": 27400024,
+          "rc1:u": 35600725,
+          "r1ae:u": 0,
+          "r100001ea0:u": 362211596,
+          "r1af:u": 90252883
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 95,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256799827,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 1336899,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 95,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 327672649,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 366088297,
+          "r1af:u": 91222071
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 96,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 248568777,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2405589,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 96,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 322487027,
+          "instructions:u": 27400023,
+          "rc1:u": 35600398,
+          "r1ae:u": 0,
+          "r100001ea0:u": 360522865,
+          "r1af:u": 89830713
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 104,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255299128,
+          "instructions:u": 27400023,
+          "rc1:u": 35600404,
+          "r1ae:u": 0,
+          "r100001ea0:u": 5022777,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 104,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 324775788,
+          "instructions:u": 27400023,
+          "rc1:u": 35600409,
+          "r1ae:u": 0,
+          "r100001ea0:u": 391055101,
+          "r1af:u": 97463772
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 112,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255867068,
+          "instructions:u": 27400023,
+          "rc1:u": 35600394,
+          "r1ae:u": 0,
+          "r100001ea0:u": 3309513,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 112,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 322607888,
+          "instructions:u": 27400023,
+          "rc1:u": 35600404,
+          "r1ae:u": 0,
+          "r100001ea0:u": 392536689,
+          "r1af:u": 97734169
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "ready",
+      "input": 128,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256035971,
+          "instructions:u": 27400023,
+          "rc1:u": 35600404,
+          "r1ae:u": 0,
+          "r100001ea0:u": 3286665,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "dependent",
+      "input": 128,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 344055038,
+          "instructions:u": 27400023,
+          "rc1:u": 35600394,
+          "r1ae:u": 0,
+          "r100001ea0:u": 408461237,
+          "r1af:u": 101615306
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 128,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 344052746,
+          "instructions:u": 27400023,
+          "rc1:u": 35600377,
+          "r1ae:u": 0,
+          "r100001ea0:u": 408772701,
+          "r1af:u": 101693172
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 128,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255656842,
+          "instructions:u": 27400023,
+          "rc1:u": 35600370,
+          "r1ae:u": 0,
+          "r100001ea0:u": 3370917,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 112,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 320539535,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 390778865,
+          "r1af:u": 97294713
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 112,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256286380,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 3369195,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 104,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 320381783,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 387619605,
+          "r1af:u": 96604898
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 104,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 254707623,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4902195,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 96,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 324275324,
+          "instructions:u": 27400023,
+          "rc1:u": 35600394,
+          "r1ae:u": 0,
+          "r100001ea0:u": 364212181,
+          "r1af:u": 90753042
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 96,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 250088447,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2454267,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 95,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 322898014,
+          "instructions:u": 27400024,
+          "rc1:u": 35600698,
+          "r1ae:u": 0,
+          "r100001ea0:u": 360781535,
+          "r1af:u": 89895379
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 95,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 262105633,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 1323753,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 94,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 322573073,
+          "instructions:u": 27400023,
+          "rc1:u": 35600394,
+          "r1ae:u": 0,
+          "r100001ea0:u": 359908157,
+          "r1af:u": 89677036
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 94,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256165721,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4162323,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 93,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 320668469,
+          "instructions:u": 27400023,
+          "rc1:u": 35600409,
+          "r1ae:u": 0,
+          "r100001ea0:u": 354512709,
+          "r1af:u": 88328174
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 93,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 267308815,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 6458127,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 92,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 320409957,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 385094597,
+          "r1af:u": 95973646
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 92,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 249849807,
+          "instructions:u": 27400023,
+          "rc1:u": 35600392,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2402817,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 91,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 323782893,
+          "instructions:u": 27400023,
+          "rc1:u": 35600406,
+          "r1ae:u": 0,
+          "r100001ea0:u": 361077429,
+          "r1af:u": 89969354
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 91,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256252386,
+          "instructions:u": 27400023,
+          "rc1:u": 35600394,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4284333,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 90,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 320231696,
+          "instructions:u": 27400023,
+          "rc1:u": 35600391,
+          "r1ae:u": 0,
+          "r100001ea0:u": 265366150,
+          "r1af:u": 87855379
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 90,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 249630933,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2367789,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 89,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 320613849,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 266505184,
+          "r1af:u": 88235057
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 89,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 244033623,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 5026389,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 88,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 343847544,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 300904012,
+          "r1af:u": 99701333
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 88,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 244216538,
+          "instructions:u": 27400023,
+          "rc1:u": 35600392,
+          "r1ae:u": 0,
+          "r100001ea0:u": 5019795,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 87,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 321467067,
+          "instructions:u": 27400023,
+          "rc1:u": 35600412,
+          "r1ae:u": 0,
+          "r100001ea0:u": 292972195,
+          "r1af:u": 97057394
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 87,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 249978098,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2378205,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 86,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 257719520,
+          "instructions:u": 27400023,
+          "rc1:u": 35600394,
+          "r1ae:u": 0,
+          "r100001ea0:u": 351135119,
+          "r1af:u": 86726714
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 86,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 263400920,
+          "instructions:u": 27400023,
+          "rc1:u": 35600409,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2481567,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 85,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 259356551,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 355506221,
+          "r1af:u": 87796778
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 85,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 242403380,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4800849,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 84,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 258768864,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 353542563,
+          "r1af:u": 87316710
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 84,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 250097962,
+          "instructions:u": 27400023,
+          "rc1:u": 35600392,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2376315,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 83,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 246326823,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 354299453,
+          "r1af:u": 87344516
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 83,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255861725,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 3255543,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 82,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256195945,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 68805037,
+          "r1af:u": 17800000
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 82,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256316013,
+          "instructions:u": 27400023,
+          "rc1:u": 35600392,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4299369,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 81,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256209197,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 67919971,
+          "r1af:u": 17800000
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 81,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255661942,
+          "instructions:u": 27400023,
+          "rc1:u": 35600390,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4326753,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 80,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 243641481,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 30447431,
+          "r1af:u": 7800000
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 80,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255403405,
+          "instructions:u": 27400023,
+          "rc1:u": 35600404,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4142961,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 76,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255041690,
+          "instructions:u": 27400023,
+          "rc1:u": 35600390,
+          "r1ae:u": 0,
+          "r100001ea0:u": 14886105,
+          "r1af:u": 3200000
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 76,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256469217,
+          "instructions:u": 27400023,
+          "rc1:u": 35600398,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4281351,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 72,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256469644,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 9807037,
+          "r1af:u": 1800000
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 72,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255590619,
+          "instructions:u": 27400023,
+          "rc1:u": 35600412,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4308735,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 64,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 257448419,
+          "instructions:u": 27400023,
+          "rc1:u": 35600394,
+          "r1ae:u": 0,
+          "r100001ea0:u": 6207347,
+          "r1af:u": 600000
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 64,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256351259,
+          "instructions:u": 27400023,
+          "rc1:u": 35600392,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4275891,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 32,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 249966224,
+          "instructions:u": 27400023,
+          "rc1:u": 35600409,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2485011,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 32,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256113279,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4136703,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "dependent",
+      "input": 0,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255564369,
+          "instructions:u": 27400024,
+          "rc1:u": 35600740,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4168812,
+          "r1af:u": 30
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "ready",
+      "input": 0,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256624307,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 3328497,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "chains",
+      "input": 8,
+      "iterations": 1000000,
+      "groups": [
+        {
+          "cycles:u": 48003036,
+          "instructions:u": 130000042,
+          "rc1:u": 129000421,
+          "r1ae:u": 0,
+          "r100001ea0:u": 254999432,
+          "r1af:u": 31749925
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "chains",
+      "input": 4,
+      "iterations": 1000000,
+      "groups": [
+        {
+          "cycles:u": 96001323,
+          "instructions:u": 130000034,
+          "rc1:u": 129000426,
+          "r1ae:u": 0,
+          "r100001ea0:u": 638999228,
+          "r1af:u": 79749901
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "chains",
+      "input": 2,
+      "iterations": 1000000,
+      "groups": [
+        {
+          "cycles:u": 192001329,
+          "instructions:u": 130000030,
+          "rc1:u": 129000401,
+          "r1ae:u": 0,
+          "r100001ea0:u": 1406997709,
+          "r1af:u": 175749710
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "chains",
+      "input": 1,
+      "iterations": 1000000,
+      "groups": [
+        {
+          "cycles:u": 384001504,
+          "instructions:u": 130000028,
+          "rc1:u": 129000412,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2942996618,
+          "r1af:u": 367749464
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "chains",
+      "input": 1,
+      "iterations": 1000000,
+      "groups": [
+        {
+          "cycles:u": 384000616,
+          "instructions:u": 130000028,
+          "rc1:u": 129000420,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2942998976,
+          "r1af:u": 367749744
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "chains",
+      "input": 2,
+      "iterations": 1000000,
+      "groups": [
+        {
+          "cycles:u": 192002541,
+          "instructions:u": 130000030,
+          "rc1:u": 129000429,
+          "r1ae:u": 0,
+          "r100001ea0:u": 1406998399,
+          "r1af:u": 175749793
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "chains",
+      "input": 4,
+      "iterations": 1000000,
+      "groups": [
+        {
+          "cycles:u": 96001228,
+          "instructions:u": 130000034,
+          "rc1:u": 129000404,
+          "r1ae:u": 0,
+          "r100001ea0:u": 638998940,
+          "r1af:u": 79749863
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "chains",
+      "input": 8,
+      "iterations": 1000000,
+      "groups": [
+        {
+          "cycles:u": 48001752,
+          "instructions:u": 130000042,
+          "rc1:u": 129000432,
+          "r1ae:u": 0,
+          "r100001ea0:u": 254999573,
+          "r1af:u": 31749945
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 0,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255408672,
+          "instructions:u": 27400023,
+          "rc1:u": 35600398,
+          "r1ae:u": 0,
+          "r100001ea0:u": 3214803,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 0,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256578491,
+          "instructions:u": 27400023,
+          "rc1:u": 35600384,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4292481,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 32,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255823286,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4157451,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 32,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 250853896,
+          "instructions:u": 27400023,
+          "rc1:u": 35600380,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2632557,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 64,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255282358,
+          "instructions:u": 27400023,
+          "rc1:u": 35600394,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4308441,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 64,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256607074,
+          "instructions:u": 27400023,
+          "rc1:u": 35600372,
+          "r1ae:u": 0,
+          "r100001ea0:u": 6344939,
+          "r1af:u": 600000
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 72,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256198947,
+          "instructions:u": 27400023,
+          "rc1:u": 35600405,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4342755,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 72,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255904483,
+          "instructions:u": 27400023,
+          "rc1:u": 35600398,
+          "r1ae:u": 0,
+          "r100001ea0:u": 9700399,
+          "r1af:u": 1800000
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 76,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256073612,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4112553,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 76,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255710411,
+          "instructions:u": 27400023,
+          "rc1:u": 35600394,
+          "r1ae:u": 0,
+          "r100001ea0:u": 14882997,
+          "r1af:u": 3200000
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 80,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255780864,
+          "instructions:u": 27400023,
+          "rc1:u": 35600397,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4287651,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 80,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 243015113,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 30428489,
+          "r1af:u": 7800000
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 81,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255806315,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4167741,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 81,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256852742,
+          "instructions:u": 27400024,
+          "rc1:u": 35600740,
+          "r1ae:u": 0,
+          "r100001ea0:u": 68011981,
+          "r1af:u": 17800031
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 82,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 254806426,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4147497,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 82,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255962301,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 68782441,
+          "r1af:u": 17800000
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 83,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255919422,
+          "instructions:u": 27400023,
+          "rc1:u": 35600409,
+          "r1ae:u": 0,
+          "r100001ea0:u": 3315057,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 83,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 246456748,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 355080497,
+          "r1af:u": 87576968
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 84,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 250509939,
+          "instructions:u": 27400023,
+          "rc1:u": 35600404,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2437425,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 84,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 259566233,
+          "instructions:u": 27400023,
+          "rc1:u": 35600409,
+          "r1ae:u": 0,
+          "r100001ea0:u": 356752531,
+          "r1af:u": 88118488
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 85,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 243796099,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 5034747,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 85,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 258461833,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 352976483,
+          "r1af:u": 87151208
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 86,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 264293123,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2650617,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 86,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 258670240,
+          "instructions:u": 27400023,
+          "rc1:u": 35600389,
+          "r1ae:u": 0,
+          "r100001ea0:u": 354125771,
+          "r1af:u": 87476120
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 87,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 251164275,
+          "instructions:u": 27400023,
+          "rc1:u": 35600420,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2455695,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 87,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 319780073,
+          "instructions:u": 27400023,
+          "rc1:u": 35600404,
+          "r1ae:u": 0,
+          "r100001ea0:u": 290662366,
+          "r1af:u": 96287451
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 88,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 242829538,
+          "instructions:u": 27400023,
+          "rc1:u": 35600398,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4845621,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 88,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 344126745,
+          "instructions:u": 27400023,
+          "rc1:u": 35600409,
+          "r1ae:u": 0,
+          "r100001ea0:u": 300963448,
+          "r1af:u": 99721145
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 89,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 243152299,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4990941,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 89,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 321732836,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 268277932,
+          "r1af:u": 88825973
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 90,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 249652167,
+          "instructions:u": 27400023,
+          "rc1:u": 35600377,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2341833,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 90,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 321070566,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 266848609,
+          "r1af:u": 88349532
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 91,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 256674532,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4305123,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 91,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 322983446,
+          "instructions:u": 27400024,
+          "rc1:u": 35600740,
+          "r1ae:u": 0,
+          "r100001ea0:u": 360463604,
+          "r1af:u": 89815901
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 92,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 248980123,
+          "instructions:u": 27400023,
+          "rc1:u": 35600392,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2267409,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 92,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 320077520,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 382071021,
+          "r1af:u": 95217752
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 93,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 272405088,
+          "instructions:u": 27400023,
+          "rc1:u": 35600409,
+          "r1ae:u": 0,
+          "r100001ea0:u": 7040373,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 93,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 320549384,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 354469465,
+          "r1af:u": 88317363
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 94,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 257096785,
+          "instructions:u": 27400023,
+          "rc1:u": 35600392,
+          "r1ae:u": 0,
+          "r100001ea0:u": 4332591,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 94,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 322433628,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 359531837,
+          "r1af:u": 89582956
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 95,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 261916364,
+          "instructions:u": 27400023,
+          "rc1:u": 35600404,
+          "r1ae:u": 0,
+          "r100001ea0:u": 1377933,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 95,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 322297111,
+          "instructions:u": 27400023,
+          "rc1:u": 35600394,
+          "r1ae:u": 0,
+          "r100001ea0:u": 360508145,
+          "r1af:u": 89827033
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 96,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 250413586,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 2537805,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 96,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 320475138,
+          "instructions:u": 27400023,
+          "rc1:u": 35600404,
+          "r1ae:u": 0,
+          "r100001ea0:u": 357439817,
+          "r1af:u": 89059951
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 104,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 254878338,
+          "instructions:u": 27400023,
+          "rc1:u": 35600419,
+          "r1ae:u": 0,
+          "r100001ea0:u": 5042601,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 104,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 320371372,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 387032317,
+          "r1af:u": 96458076
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 112,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255894127,
+          "instructions:u": 27400023,
+          "rc1:u": 35600413,
+          "r1ae:u": 0,
+          "r100001ea0:u": 3314553,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 112,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 322533266,
+          "instructions:u": 27400023,
+          "rc1:u": 35600394,
+          "r1ae:u": 0,
+          "r100001ea0:u": 392311617,
+          "r1af:u": 97677902
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "ready",
+      "input": 128,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 255753057,
+          "instructions:u": 27400023,
+          "rc1:u": 35600409,
+          "r1ae:u": 0,
+          "r100001ea0:u": 3303675,
+          "r1af:u": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "dependent",
+      "input": 128,
+      "iterations": 200000,
+      "groups": [
+        {
+          "cycles:u": 343610778,
+          "instructions:u": 27400023,
+          "rc1:u": 35600409,
+          "r1ae:u": 0,
+          "r100001ea0:u": 407983373,
+          "r1af:u": 101495840
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2672 @@
+{
+  "metadata": {
+    "model": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "microcode": "0xb404023",
+    "cpu": 9,
+    "controller": 11,
+    "kernel": "7.3.4-arch1-1",
+    "scheduling": "SCHED_OTHER",
+    "coverage_percent": 100,
+    "rounds": 7,
+    "compiler": "gcc (GCC) 16.1.1 20260728",
+    "guest_instructions": 30646178,
+    "guest_cycles": 96241370,
+    "boost": "1",
+    "governor": "performance",
+    "siblings": "9,25",
+    "perf": "perf version 7.3.6-1",
+    "source_sha256": {
+      "cputest/cpuperf.c": "47813fb8ec98fc19375cc343779a52dafd7a334f52fad29dd794d063b4c2553b",
+      "cputest/build_cpuperf.sh": "b89e5d41c45018c26a823d4b6bcd53abff32af9859f2b0f7bd1b704c8fae7910",
+      "cpu_register/generate.py": "62a6397cede4c1f3f9d945665e79066135c63fe254ad50aae7f23b073d4c6864",
+      "mknes_cpu.c": "523225464b53f3c4dba1f0e9cbd7730b43f596fa452a0a7cdb372abcaaa65593",
+      "mknes_cpu_state.h": "cd60ae3b2697176db1259e1a19e1b8fd21989ba05c4d19e38959f4d3551cdde0",
+      "mknes_cpu_bus.inc": "13648d0348bbdd2f93529b11ce15688128444e73f937d1adbbdc4893f331b2d0",
+      "mknes_cpu_core.inc": "a2db6609bece22c0d0703b16dff116c6eb91ecece4405baacfef2e46b8ab35c0",
+      "mknes_cpu_opcodes.c": "86ba877b00cdb6e871ca7de771be8001e1e80b79e4ac2f1a2a82d7a46e7c870d",
+      "mknes_cpu_opcodes_ud.c": "34770263cc63bddfaf83ceeb61c1389d8f18f193acd5ff42b5a0185df7e7cd15"
+    },
+    "image_sha256": "fa12bfc761e6f9057e4cc01a665a7b800ff01ae91f598af1e39a1201d01953fd"
+  },
+  "samples": [
+    {
+      "round": 1,
+      "width": 0,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 229781491,
+        "instructions:u": 1256712657,
+        "r1af:u": 32270119,
+        "branch-misses:u": 171609,
+        "r1ae:u": 2884965,
+        "r100001ea0:u": 493883080
+      }
+    },
+    {
+      "round": 1,
+      "width": 24,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 380761289,
+        "instructions:u": 2022867068,
+        "r1af:u": 83760119,
+        "branch-misses:u": 271095,
+        "r1ae:u": 1318949,
+        "r100001ea0:u": 929440852
+      }
+    },
+    {
+      "round": 1,
+      "width": 28,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 411796844,
+        "instructions:u": 2145451778,
+        "r1af:u": 109546161,
+        "branch-misses:u": 172238,
+        "r1ae:u": 1372807,
+        "r100001ea0:u": 1073264986
+      }
+    },
+    {
+      "round": 1,
+      "width": 32,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 436615455,
+        "instructions:u": 2268036485,
+        "r1af:u": 110844045,
+        "branch-misses:u": 173461,
+        "r1ae:u": 1626652,
+        "r100001ea0:u": 1145452898
+      }
+    },
+    {
+      "round": 1,
+      "width": 24,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 387009230,
+        "instructions:u": 2022867069,
+        "r1af:u": 84157470,
+        "branch-misses:u": 376700,
+        "r1ae:u": 2986799,
+        "r100001ea0:u": 946366616
+      }
+    },
+    {
+      "round": 1,
+      "width": 28,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 411070226,
+        "instructions:u": 2145451777,
+        "r1af:u": 105618504,
+        "branch-misses:u": 304508,
+        "r1ae:u": 1124260,
+        "r100001ea0:u": 1041403720
+      }
+    },
+    {
+      "round": 1,
+      "width": 32,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 434046397,
+        "instructions:u": 2268036482,
+        "r1af:u": 106429675,
+        "branch-misses:u": 234737,
+        "r1ae:u": 1414001,
+        "r100001ea0:u": 1107703025
+      }
+    },
+    {
+      "round": 1,
+      "width": 24,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 393924787,
+        "instructions:u": 2022867066,
+        "r1af:u": 88712003,
+        "branch-misses:u": 431982,
+        "r1ae:u": 762600,
+        "r100001ea0:u": 966543215
+      }
+    },
+    {
+      "round": 1,
+      "width": 28,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 418519113,
+        "instructions:u": 2145451777,
+        "r1af:u": 110625079,
+        "branch-misses:u": 381734,
+        "r1ae:u": 824524,
+        "r100001ea0:u": 1080011341
+      }
+    },
+    {
+      "round": 1,
+      "width": 32,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 435485825,
+        "instructions:u": 2268036484,
+        "r1af:u": 109661828,
+        "branch-misses:u": 190027,
+        "r1ae:u": 1423698,
+        "r100001ea0:u": 1133431489
+      }
+    },
+    {
+      "round": 1,
+      "width": 24,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 391320714,
+        "instructions:u": 2022867069,
+        "r1af:u": 96901711,
+        "branch-misses:u": 200603,
+        "r1ae:u": 680472,
+        "r100001ea0:u": 1027174134
+      }
+    },
+    {
+      "round": 1,
+      "width": 28,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 421020402,
+        "instructions:u": 2145451775,
+        "r1af:u": 114054826,
+        "branch-misses:u": 344167,
+        "r1ae:u": 597074,
+        "r100001ea0:u": 1107535595
+      }
+    },
+    {
+      "round": 1,
+      "width": 32,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 441953765,
+        "instructions:u": 2268036483,
+        "r1af:u": 113686031,
+        "branch-misses:u": 298338,
+        "r1ae:u": 1187138,
+        "r100001ea0:u": 1163518873
+      }
+    },
+    {
+      "round": 1,
+      "width": 24,
+      "depth": 18,
+      "counts": {
+        "cycles:u": 394166584,
+        "instructions:u": 2022867067,
+        "r1af:u": 100175230,
+        "branch-misses:u": 182256,
+        "r1ae:u": 893587,
+        "r100001ea0:u": 1054337986
+      }
+    },
+    {
+      "round": 1,
+      "width": 24,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 406690501,
+        "instructions:u": 2022867066,
+        "r1af:u": 105645659,
+        "branch-misses:u": 441634,
+        "r1ae:u": 1134265,
+        "r100001ea0:u": 1101144593
+      }
+    },
+    {
+      "round": 1,
+      "width": 28,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 433088374,
+        "instructions:u": 2145451777,
+        "r1af:u": 120540409,
+        "branch-misses:u": 555505,
+        "r1ae:u": 1206529,
+        "r100001ea0:u": 1162668933
+      }
+    },
+    {
+      "round": 1,
+      "width": 32,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 445590683,
+        "instructions:u": 2268036483,
+        "r1af:u": 118343459,
+        "branch-misses:u": 227981,
+        "r1ae:u": 2163975,
+        "r100001ea0:u": 1209468927
+      }
+    },
+    {
+      "round": 1,
+      "width": 24,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 410704729,
+        "instructions:u": 2022867069,
+        "r1af:u": 112917122,
+        "branch-misses:u": 311976,
+        "r1ae:u": 1478022,
+        "r100001ea0:u": 1159318048
+      }
+    },
+    {
+      "round": 1,
+      "width": 28,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 436344441,
+        "instructions:u": 2145451776,
+        "r1af:u": 129164906,
+        "branch-misses:u": 332429,
+        "r1ae:u": 2099157,
+        "r100001ea0:u": 1233985968
+      }
+    },
+    {
+      "round": 1,
+      "width": 32,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 453978959,
+        "instructions:u": 2268036482,
+        "r1af:u": 122922807,
+        "branch-misses:u": 317489,
+        "r1ae:u": 3602071,
+        "r100001ea0:u": 1249139895
+      }
+    },
+    {
+      "round": 1,
+      "width": 24,
+      "depth": 23,
+      "counts": {
+        "cycles:u": 415516689,
+        "instructions:u": 2022867065,
+        "r1af:u": 118390524,
+        "branch-misses:u": 278070,
+        "r1ae:u": 1716279,
+        "r100001ea0:u": 1206126656
+      }
+    },
+    {
+      "round": 1,
+      "width": 28,
+      "depth": 24,
+      "counts": {
+        "cycles:u": 443227084,
+        "instructions:u": 2145451776,
+        "r1af:u": 139523330,
+        "branch-misses:u": 233003,
+        "r1ae:u": 2924138,
+        "r100001ea0:u": 1316178636
+      }
+    },
+    {
+      "round": 1,
+      "width": 32,
+      "depth": 24,
+      "counts": {
+        "cycles:u": 461969624,
+        "instructions:u": 2268036499,
+        "r1af:u": 134906579,
+        "branch-misses:u": 179238,
+        "r1ae:u": 6417810,
+        "r100001ea0:u": 1353893933
+      }
+    },
+    {
+      "round": 1,
+      "width": 28,
+      "depth": 26,
+      "counts": {
+        "cycles:u": 458741654,
+        "instructions:u": 2145451776,
+        "r1af:u": 151181276,
+        "branch-misses:u": 344304,
+        "r1ae:u": 3705175,
+        "r100001ea0:u": 1412113405
+      }
+    },
+    {
+      "round": 1,
+      "width": 32,
+      "depth": 26,
+      "counts": {
+        "cycles:u": 478941683,
+        "instructions:u": 2268036485,
+        "r1af:u": 148436368,
+        "branch-misses:u": 298347,
+        "r1ae:u": 7189308,
+        "r100001ea0:u": 1468586200
+      }
+    },
+    {
+      "round": 1,
+      "width": 28,
+      "depth": 27,
+      "counts": {
+        "cycles:u": 462512067,
+        "instructions:u": 2145451774,
+        "r1af:u": 156916842,
+        "branch-misses:u": 295229,
+        "r1ae:u": 3578257,
+        "r100001ea0:u": 1458212539
+      }
+    },
+    {
+      "round": 1,
+      "width": 32,
+      "depth": 28,
+      "counts": {
+        "cycles:u": 488664624,
+        "instructions:u": 2268036484,
+        "r1af:u": 161372728,
+        "branch-misses:u": 190674,
+        "r1ae:u": 8029810,
+        "r100001ea0:u": 1564370913
+      }
+    },
+    {
+      "round": 1,
+      "width": 32,
+      "depth": 30,
+      "counts": {
+        "cycles:u": 500510084,
+        "instructions:u": 2268036483,
+        "r1af:u": 174008784,
+        "branch-misses:u": 173568,
+        "r1ae:u": 8221207,
+        "r100001ea0:u": 1664749784
+      }
+    },
+    {
+      "round": 1,
+      "width": 32,
+      "depth": 31,
+      "counts": {
+        "cycles:u": 508383835,
+        "instructions:u": 2268036484,
+        "r1af:u": 180809337,
+        "branch-misses:u": 190512,
+        "r1ae:u": 8642686,
+        "r100001ea0:u": 1723412709
+      }
+    },
+    {
+      "round": 2,
+      "width": 32,
+      "depth": 31,
+      "counts": {
+        "cycles:u": 510971835,
+        "instructions:u": 2268036484,
+        "r1af:u": 181282985,
+        "branch-misses:u": 267093,
+        "r1ae:u": 8637284,
+        "r100001ea0:u": 1728663739
+      }
+    },
+    {
+      "round": 2,
+      "width": 32,
+      "depth": 30,
+      "counts": {
+        "cycles:u": 500471722,
+        "instructions:u": 2268036484,
+        "r1af:u": 174130796,
+        "branch-misses:u": 171584,
+        "r1ae:u": 8252925,
+        "r100001ea0:u": 1665547067
+      }
+    },
+    {
+      "round": 2,
+      "width": 32,
+      "depth": 28,
+      "counts": {
+        "cycles:u": 488245919,
+        "instructions:u": 2268036483,
+        "r1af:u": 161529506,
+        "branch-misses:u": 173224,
+        "r1ae:u": 8012091,
+        "r100001ea0:u": 1565243416
+      }
+    },
+    {
+      "round": 2,
+      "width": 28,
+      "depth": 27,
+      "counts": {
+        "cycles:u": 459146380,
+        "instructions:u": 2145451775,
+        "r1af:u": 157220933,
+        "branch-misses:u": 173049,
+        "r1ae:u": 3544930,
+        "r100001ea0:u": 1457747413
+      }
+    },
+    {
+      "round": 2,
+      "width": 32,
+      "depth": 26,
+      "counts": {
+        "cycles:u": 479514343,
+        "instructions:u": 2268036484,
+        "r1af:u": 148683564,
+        "branch-misses:u": 317807,
+        "r1ae:u": 7172664,
+        "r100001ea0:u": 1463720941
+      }
+    },
+    {
+      "round": 2,
+      "width": 28,
+      "depth": 26,
+      "counts": {
+        "cycles:u": 455543573,
+        "instructions:u": 2145451803,
+        "r1af:u": 150258368,
+        "branch-misses:u": 285090,
+        "r1ae:u": 3401794,
+        "r100001ea0:u": 1403493217
+      }
+    },
+    {
+      "round": 2,
+      "width": 32,
+      "depth": 24,
+      "counts": {
+        "cycles:u": 465409121,
+        "instructions:u": 2268036486,
+        "r1af:u": 134344673,
+        "branch-misses:u": 298611,
+        "r1ae:u": 6392372,
+        "r100001ea0:u": 1356355321
+      }
+    },
+    {
+      "round": 2,
+      "width": 28,
+      "depth": 24,
+      "counts": {
+        "cycles:u": 441518568,
+        "instructions:u": 2145451775,
+        "r1af:u": 139661032,
+        "branch-misses:u": 171796,
+        "r1ae:u": 2913549,
+        "r100001ea0:u": 1315108548
+      }
+    },
+    {
+      "round": 2,
+      "width": 24,
+      "depth": 23,
+      "counts": {
+        "cycles:u": 413075776,
+        "instructions:u": 2022867069,
+        "r1af:u": 117980633,
+        "branch-misses:u": 200762,
+        "r1ae:u": 1756232,
+        "r100001ea0:u": 1201703650
+      }
+    },
+    {
+      "round": 2,
+      "width": 32,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 452656402,
+        "instructions:u": 2268036494,
+        "r1af:u": 123374726,
+        "branch-misses:u": 277642,
+        "r1ae:u": 3606264,
+        "r100001ea0:u": 1259426974
+      }
+    },
+    {
+      "round": 2,
+      "width": 28,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 435350827,
+        "instructions:u": 2145451776,
+        "r1af:u": 129175020,
+        "branch-misses:u": 304314,
+        "r1ae:u": 2084069,
+        "r100001ea0:u": 1234320353
+      }
+    },
+    {
+      "round": 2,
+      "width": 24,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 407001653,
+        "instructions:u": 2022867069,
+        "r1af:u": 112431015,
+        "branch-misses:u": 172641,
+        "r1ae:u": 1526043,
+        "r100001ea0:u": 1154715908
+      }
+    },
+    {
+      "round": 2,
+      "width": 32,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 447100469,
+        "instructions:u": 2268036619,
+        "r1af:u": 118493341,
+        "branch-misses:u": 299291,
+        "r1ae:u": 2082494,
+        "r100001ea0:u": 1210461762
+      }
+    },
+    {
+      "round": 2,
+      "width": 28,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 429028464,
+        "instructions:u": 2145451778,
+        "r1af:u": 120167330,
+        "branch-misses:u": 440686,
+        "r1ae:u": 1364057,
+        "r100001ea0:u": 1158308598
+      }
+    },
+    {
+      "round": 2,
+      "width": 24,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 401079567,
+        "instructions:u": 2022867201,
+        "r1af:u": 106752613,
+        "branch-misses:u": 172376,
+        "r1ae:u": 1630099,
+        "r100001ea0:u": 1111102917
+      }
+    },
+    {
+      "round": 2,
+      "width": 24,
+      "depth": 18,
+      "counts": {
+        "cycles:u": 394252206,
+        "instructions:u": 2022867070,
+        "r1af:u": 100203997,
+        "branch-misses:u": 182275,
+        "r1ae:u": 896536,
+        "r100001ea0:u": 1055133549
+      }
+    },
+    {
+      "round": 2,
+      "width": 32,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 442730047,
+        "instructions:u": 2268036485,
+        "r1af:u": 113356487,
+        "branch-misses:u": 318050,
+        "r1ae:u": 1112056,
+        "r100001ea0:u": 1169269650
+      }
+    },
+    {
+      "round": 2,
+      "width": 28,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 419640230,
+        "instructions:u": 2145451776,
+        "r1af:u": 112084429,
+        "branch-misses:u": 302713,
+        "r1ae:u": 3915417,
+        "r100001ea0:u": 1112552801
+      }
+    },
+    {
+      "round": 2,
+      "width": 24,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 389685296,
+        "instructions:u": 2022867066,
+        "r1af:u": 96017623,
+        "branch-misses:u": 171428,
+        "r1ae:u": 696702,
+        "r100001ea0:u": 1019785084
+      }
+    },
+    {
+      "round": 2,
+      "width": 32,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 438651295,
+        "instructions:u": 2268036483,
+        "r1af:u": 109327717,
+        "branch-misses:u": 298217,
+        "r1ae:u": 1363545,
+        "r100001ea0:u": 1129743340
+      }
+    },
+    {
+      "round": 2,
+      "width": 28,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 414798595,
+        "instructions:u": 2145451777,
+        "r1af:u": 110553942,
+        "branch-misses:u": 251534,
+        "r1ae:u": 820488,
+        "r100001ea0:u": 1076128910
+      }
+    },
+    {
+      "round": 2,
+      "width": 24,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 385451298,
+        "instructions:u": 2022867067,
+        "r1af:u": 89689829,
+        "branch-misses:u": 200478,
+        "r1ae:u": 750567,
+        "r100001ea0:u": 969114421
+      }
+    },
+    {
+      "round": 2,
+      "width": 32,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 436051872,
+        "instructions:u": 2268036482,
+        "r1af:u": 106547379,
+        "branch-misses:u": 298492,
+        "r1ae:u": 1415526,
+        "r100001ea0:u": 1110048429
+      }
+    },
+    {
+      "round": 2,
+      "width": 28,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 410769598,
+        "instructions:u": 2145451775,
+        "r1af:u": 105528633,
+        "branch-misses:u": 259883,
+        "r1ae:u": 1116446,
+        "r100001ea0:u": 1040630371
+      }
+    },
+    {
+      "round": 2,
+      "width": 24,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 379530984,
+        "instructions:u": 2022867068,
+        "r1af:u": 84388675,
+        "branch-misses:u": 200376,
+        "r1ae:u": 1094350,
+        "r100001ea0:u": 931040337
+      }
+    },
+    {
+      "round": 2,
+      "width": 32,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 436154101,
+        "instructions:u": 2268036616,
+        "r1af:u": 110070387,
+        "branch-misses:u": 173717,
+        "r1ae:u": 1632370,
+        "r100001ea0:u": 1138310133
+      }
+    },
+    {
+      "round": 2,
+      "width": 28,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 413614145,
+        "instructions:u": 2145451778,
+        "r1af:u": 109324983,
+        "branch-misses:u": 233160,
+        "r1ae:u": 1376215,
+        "r100001ea0:u": 1073798158
+      }
+    },
+    {
+      "round": 2,
+      "width": 24,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 380407058,
+        "instructions:u": 2022867067,
+        "r1af:u": 83972807,
+        "branch-misses:u": 232873,
+        "r1ae:u": 1310622,
+        "r100001ea0:u": 930758903
+      }
+    },
+    {
+      "round": 2,
+      "width": 0,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 231400896,
+        "instructions:u": 1256712656,
+        "r1af:u": 32796857,
+        "branch-misses:u": 199200,
+        "r1ae:u": 2706761,
+        "r100001ea0:u": 497838923
+      }
+    },
+    {
+      "round": 3,
+      "width": 0,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 231578996,
+        "instructions:u": 1256712656,
+        "r1af:u": 32253556,
+        "branch-misses:u": 219354,
+        "r1ae:u": 2955214,
+        "r100001ea0:u": 495356167
+      }
+    },
+    {
+      "round": 3,
+      "width": 24,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 384166012,
+        "instructions:u": 2022867083,
+        "r1af:u": 83997839,
+        "branch-misses:u": 347050,
+        "r1ae:u": 1347019,
+        "r100001ea0:u": 934502706
+      }
+    },
+    {
+      "round": 3,
+      "width": 28,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 412926073,
+        "instructions:u": 2145451775,
+        "r1af:u": 110592722,
+        "branch-misses:u": 171451,
+        "r1ae:u": 1440955,
+        "r100001ea0:u": 1081176346
+      }
+    },
+    {
+      "round": 3,
+      "width": 32,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 437047584,
+        "instructions:u": 2268036484,
+        "r1af:u": 111073730,
+        "branch-misses:u": 171504,
+        "r1ae:u": 2042241,
+        "r100001ea0:u": 1150055830
+      }
+    },
+    {
+      "round": 3,
+      "width": 24,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 382517516,
+        "instructions:u": 2022867069,
+        "r1af:u": 84403213,
+        "branch-misses:u": 331334,
+        "r1ae:u": 550050,
+        "r100001ea0:u": 928910027
+      }
+    },
+    {
+      "round": 3,
+      "width": 28,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 412163650,
+        "instructions:u": 2145451775,
+        "r1af:u": 105572179,
+        "branch-misses:u": 341051,
+        "r1ae:u": 1117867,
+        "r100001ea0:u": 1042409316
+      }
+    },
+    {
+      "round": 3,
+      "width": 32,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 433484381,
+        "instructions:u": 2268036485,
+        "r1af:u": 107288105,
+        "branch-misses:u": 171365,
+        "r1ae:u": 1409268,
+        "r100001ea0:u": 1114814739
+      }
+    },
+    {
+      "round": 3,
+      "width": 24,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 386063274,
+        "instructions:u": 2022867203,
+        "r1af:u": 90418223,
+        "branch-misses:u": 233157,
+        "r1ae:u": 761473,
+        "r100001ea0:u": 976796215
+      }
+    },
+    {
+      "round": 3,
+      "width": 28,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 414193963,
+        "instructions:u": 2145451775,
+        "r1af:u": 110897121,
+        "branch-misses:u": 232835,
+        "r1ae:u": 822362,
+        "r100001ea0:u": 1080360201
+      }
+    },
+    {
+      "round": 3,
+      "width": 32,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 434994552,
+        "instructions:u": 2268036485,
+        "r1af:u": 109228054,
+        "branch-misses:u": 171040,
+        "r1ae:u": 1330199,
+        "r100001ea0:u": 1127978636
+      }
+    },
+    {
+      "round": 3,
+      "width": 24,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 391912170,
+        "instructions:u": 2022867068,
+        "r1af:u": 95542079,
+        "branch-misses:u": 233285,
+        "r1ae:u": 691502,
+        "r100001ea0:u": 1015771680
+      }
+    },
+    {
+      "round": 3,
+      "width": 28,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 418317327,
+        "instructions:u": 2145451775,
+        "r1af:u": 112289770,
+        "branch-misses:u": 232934,
+        "r1ae:u": 4019480,
+        "r100001ea0:u": 1114007914
+      }
+    },
+    {
+      "round": 3,
+      "width": 32,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 438607001,
+        "instructions:u": 2268036485,
+        "r1af:u": 113512521,
+        "branch-misses:u": 171056,
+        "r1ae:u": 1131565,
+        "r100001ea0:u": 1159611023
+      }
+    },
+    {
+      "round": 3,
+      "width": 24,
+      "depth": 18,
+      "counts": {
+        "cycles:u": 398287693,
+        "instructions:u": 2022867069,
+        "r1af:u": 100515725,
+        "branch-misses:u": 297800,
+        "r1ae:u": 882817,
+        "r100001ea0:u": 1057255773
+      }
+    },
+    {
+      "round": 3,
+      "width": 24,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 400312651,
+        "instructions:u": 2022867066,
+        "r1af:u": 106262886,
+        "branch-misses:u": 181621,
+        "r1ae:u": 1180520,
+        "r100001ea0:u": 1104158466
+      }
+    },
+    {
+      "round": 3,
+      "width": 28,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 427161712,
+        "instructions:u": 2145451773,
+        "r1af:u": 120451771,
+        "branch-misses:u": 363912,
+        "r1ae:u": 1354079,
+        "r100001ea0:u": 1159652654
+      }
+    },
+    {
+      "round": 3,
+      "width": 32,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 446588214,
+        "instructions:u": 2268036483,
+        "r1af:u": 118852162,
+        "branch-misses:u": 232806,
+        "r1ae:u": 2124769,
+        "r100001ea0:u": 1208879115
+      }
+    },
+    {
+      "round": 3,
+      "width": 24,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 407546388,
+        "instructions:u": 2022867067,
+        "r1af:u": 112735386,
+        "branch-misses:u": 200905,
+        "r1ae:u": 1524102,
+        "r100001ea0:u": 1158402309
+      }
+    },
+    {
+      "round": 3,
+      "width": 28,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 431269031,
+        "instructions:u": 2145451775,
+        "r1af:u": 129461966,
+        "branch-misses:u": 171264,
+        "r1ae:u": 2154716,
+        "r100001ea0:u": 1232737362
+      }
+    },
+    {
+      "round": 3,
+      "width": 32,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 449488663,
+        "instructions:u": 2268036483,
+        "r1af:u": 123614018,
+        "branch-misses:u": 171050,
+        "r1ae:u": 3639049,
+        "r100001ea0:u": 1254840649
+      }
+    },
+    {
+      "round": 3,
+      "width": 24,
+      "depth": 23,
+      "counts": {
+        "cycles:u": 412246159,
+        "instructions:u": 2022867067,
+        "r1af:u": 117969372,
+        "branch-misses:u": 171419,
+        "r1ae:u": 1752922,
+        "r100001ea0:u": 1201094721
+      }
+    },
+    {
+      "round": 3,
+      "width": 28,
+      "depth": 24,
+      "counts": {
+        "cycles:u": 441752998,
+        "instructions:u": 2145451776,
+        "r1af:u": 139722796,
+        "branch-misses:u": 176095,
+        "r1ae:u": 2901317,
+        "r100001ea0:u": 1316982431
+      }
+    },
+    {
+      "round": 3,
+      "width": 32,
+      "depth": 24,
+      "counts": {
+        "cycles:u": 461887063,
+        "instructions:u": 2268036483,
+        "r1af:u": 134984524,
+        "branch-misses:u": 171209,
+        "r1ae:u": 6395034,
+        "r100001ea0:u": 1354407219
+      }
+    },
+    {
+      "round": 3,
+      "width": 28,
+      "depth": 26,
+      "counts": {
+        "cycles:u": 461711062,
+        "instructions:u": 2145451776,
+        "r1af:u": 153914351,
+        "branch-misses:u": 349456,
+        "r1ae:u": 3615565,
+        "r100001ea0:u": 1436548371
+      }
+    },
+    {
+      "round": 3,
+      "width": 32,
+      "depth": 26,
+      "counts": {
+        "cycles:u": 477255441,
+        "instructions:u": 2268036482,
+        "r1af:u": 148759058,
+        "branch-misses:u": 232824,
+        "r1ae:u": 7195398,
+        "r100001ea0:u": 1464254940
+      }
+    },
+    {
+      "round": 3,
+      "width": 28,
+      "depth": 27,
+      "counts": {
+        "cycles:u": 466692534,
+        "instructions:u": 2145451778,
+        "r1af:u": 156386099,
+        "branch-misses:u": 459685,
+        "r1ae:u": 3526231,
+        "r100001ea0:u": 1455840204
+      }
+    },
+    {
+      "round": 3,
+      "width": 32,
+      "depth": 28,
+      "counts": {
+        "cycles:u": 488190802,
+        "instructions:u": 2268036484,
+        "r1af:u": 161546794,
+        "branch-misses:u": 171315,
+        "r1ae:u": 7969343,
+        "r100001ea0:u": 1564897781
+      }
+    },
+    {
+      "round": 3,
+      "width": 32,
+      "depth": 30,
+      "counts": {
+        "cycles:u": 502397738,
+        "instructions:u": 2268036485,
+        "r1af:u": 175113619,
+        "branch-misses:u": 199852,
+        "r1ae:u": 8374872,
+        "r100001ea0:u": 1674117535
+      }
+    },
+    {
+      "round": 3,
+      "width": 32,
+      "depth": 31,
+      "counts": {
+        "cycles:u": 508699893,
+        "instructions:u": 2268036498,
+        "r1af:u": 180817174,
+        "branch-misses:u": 210313,
+        "r1ae:u": 8691043,
+        "r100001ea0:u": 1724155769
+      }
+    },
+    {
+      "round": 4,
+      "width": 32,
+      "depth": 31,
+      "counts": {
+        "cycles:u": 508557014,
+        "instructions:u": 2268036483,
+        "r1af:u": 180743673,
+        "branch-misses:u": 211397,
+        "r1ae:u": 8709735,
+        "r100001ea0:u": 1722963086
+      }
+    },
+    {
+      "round": 4,
+      "width": 32,
+      "depth": 30,
+      "counts": {
+        "cycles:u": 500545994,
+        "instructions:u": 2268036484,
+        "r1af:u": 174072322,
+        "branch-misses:u": 171711,
+        "r1ae:u": 8235027,
+        "r100001ea0:u": 1665079500
+      }
+    },
+    {
+      "round": 4,
+      "width": 32,
+      "depth": 28,
+      "counts": {
+        "cycles:u": 491526698,
+        "instructions:u": 2268036485,
+        "r1af:u": 161481898,
+        "branch-misses:u": 298532,
+        "r1ae:u": 8003552,
+        "r100001ea0:u": 1565848435
+      }
+    },
+    {
+      "round": 4,
+      "width": 28,
+      "depth": 27,
+      "counts": {
+        "cycles:u": 458862424,
+        "instructions:u": 2145451774,
+        "r1af:u": 156926953,
+        "branch-misses:u": 171445,
+        "r1ae:u": 3620497,
+        "r100001ea0:u": 1455995974
+      }
+    },
+    {
+      "round": 4,
+      "width": 32,
+      "depth": 26,
+      "counts": {
+        "cycles:u": 478495936,
+        "instructions:u": 2268036482,
+        "r1af:u": 148643312,
+        "branch-misses:u": 299875,
+        "r1ae:u": 7129585,
+        "r100001ea0:u": 1462637812
+      }
+    },
+    {
+      "round": 4,
+      "width": 28,
+      "depth": 26,
+      "counts": {
+        "cycles:u": 453677138,
+        "instructions:u": 2145451775,
+        "r1af:u": 151356298,
+        "branch-misses:u": 181142,
+        "r1ae:u": 3791877,
+        "r100001ea0:u": 1412865980
+      }
+    },
+    {
+      "round": 4,
+      "width": 32,
+      "depth": 24,
+      "counts": {
+        "cycles:u": 462909046,
+        "instructions:u": 2268036481,
+        "r1af:u": 135069707,
+        "branch-misses:u": 171409,
+        "r1ae:u": 7944317,
+        "r100001ea0:u": 1361644570
+      }
+    },
+    {
+      "round": 4,
+      "width": 28,
+      "depth": 24,
+      "counts": {
+        "cycles:u": 447761388,
+        "instructions:u": 2145451775,
+        "r1af:u": 139378485,
+        "branch-misses:u": 383910,
+        "r1ae:u": 2787031,
+        "r100001ea0:u": 1316687114
+      }
+    },
+    {
+      "round": 4,
+      "width": 24,
+      "depth": 23,
+      "counts": {
+        "cycles:u": 412350392,
+        "instructions:u": 2022867069,
+        "r1af:u": 118085488,
+        "branch-misses:u": 171623,
+        "r1ae:u": 1745502,
+        "r100001ea0:u": 1202092694
+      }
+    },
+    {
+      "round": 4,
+      "width": 32,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 453844603,
+        "instructions:u": 2268036483,
+        "r1af:u": 123809019,
+        "branch-misses:u": 298213,
+        "r1ae:u": 3683195,
+        "r100001ea0:u": 1264267775
+      }
+    },
+    {
+      "round": 4,
+      "width": 28,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 435349422,
+        "instructions:u": 2145451777,
+        "r1af:u": 129378191,
+        "branch-misses:u": 302548,
+        "r1ae:u": 2074016,
+        "r100001ea0:u": 1234004939
+      }
+    },
+    {
+      "round": 4,
+      "width": 24,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 407819570,
+        "instructions:u": 2022867070,
+        "r1af:u": 112379910,
+        "branch-misses:u": 189507,
+        "r1ae:u": 1519840,
+        "r100001ea0:u": 1154301162
+      }
+    },
+    {
+      "round": 4,
+      "width": 32,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 443915339,
+        "instructions:u": 2268036483,
+        "r1af:u": 118656415,
+        "branch-misses:u": 171811,
+        "r1ae:u": 2175893,
+        "r100001ea0:u": 1207250523
+      }
+    },
+    {
+      "round": 4,
+      "width": 28,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 424677807,
+        "instructions:u": 2145451776,
+        "r1af:u": 120677303,
+        "branch-misses:u": 238930,
+        "r1ae:u": 1307163,
+        "r100001ea0:u": 1160590596
+      }
+    },
+    {
+      "round": 4,
+      "width": 24,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 400013170,
+        "instructions:u": 2022867067,
+        "r1af:u": 106231049,
+        "branch-misses:u": 171410,
+        "r1ae:u": 1175091,
+        "r100001ea0:u": 1103947149
+      }
+    },
+    {
+      "round": 4,
+      "width": 24,
+      "depth": 18,
+      "counts": {
+        "cycles:u": 394380961,
+        "instructions:u": 2022867068,
+        "r1af:u": 100140224,
+        "branch-misses:u": 190383,
+        "r1ae:u": 905531,
+        "r100001ea0:u": 1054485194
+      }
+    },
+    {
+      "round": 4,
+      "width": 32,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 441003946,
+        "instructions:u": 2268036486,
+        "r1af:u": 113799225,
+        "branch-misses:u": 252141,
+        "r1ae:u": 1134912,
+        "r100001ea0:u": 1163270801
+      }
+    },
+    {
+      "round": 4,
+      "width": 28,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 415632382,
+        "instructions:u": 2145451777,
+        "r1af:u": 114108364,
+        "branch-misses:u": 181108,
+        "r1ae:u": 670932,
+        "r100001ea0:u": 1104150157
+      }
+    },
+    {
+      "round": 4,
+      "width": 24,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 391740850,
+        "instructions:u": 2022867069,
+        "r1af:u": 96133765,
+        "branch-misses:u": 235168,
+        "r1ae:u": 688757,
+        "r100001ea0:u": 1020699076
+      }
+    },
+    {
+      "round": 4,
+      "width": 32,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 434919691,
+        "instructions:u": 2268036485,
+        "r1af:u": 109775957,
+        "branch-misses:u": 172530,
+        "r1ae:u": 1319161,
+        "r100001ea0:u": 1133387724
+      }
+    },
+    {
+      "round": 4,
+      "width": 28,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 414246670,
+        "instructions:u": 2145451777,
+        "r1af:u": 112623690,
+        "branch-misses:u": 171531,
+        "r1ae:u": 822265,
+        "r100001ea0:u": 1092245342
+      }
+    },
+    {
+      "round": 4,
+      "width": 24,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 387823922,
+        "instructions:u": 2022867066,
+        "r1af:u": 92477883,
+        "branch-misses:u": 171994,
+        "r1ae:u": 1200267,
+        "r100001ea0:u": 992969824
+      }
+    },
+    {
+      "round": 4,
+      "width": 32,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 433066358,
+        "instructions:u": 2268036484,
+        "r1af:u": 106218458,
+        "branch-misses:u": 190330,
+        "r1ae:u": 1456659,
+        "r100001ea0:u": 1106026170
+      }
+    },
+    {
+      "round": 4,
+      "width": 28,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 413714655,
+        "instructions:u": 2145451776,
+        "r1af:u": 105738381,
+        "branch-misses:u": 363887,
+        "r1ae:u": 1120213,
+        "r100001ea0:u": 1044189499
+      }
+    },
+    {
+      "round": 4,
+      "width": 24,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 383021764,
+        "instructions:u": 2022867064,
+        "r1af:u": 84298334,
+        "branch-misses:u": 317742,
+        "r1ae:u": 1039556,
+        "r100001ea0:u": 930278453
+      }
+    },
+    {
+      "round": 4,
+      "width": 32,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 438132551,
+        "instructions:u": 2268036482,
+        "r1af:u": 109375615,
+        "branch-misses:u": 237207,
+        "r1ae:u": 1638369,
+        "r100001ea0:u": 1137385051
+      }
+    },
+    {
+      "round": 4,
+      "width": 28,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 413581057,
+        "instructions:u": 2145451775,
+        "r1af:u": 109335331,
+        "branch-misses:u": 232850,
+        "r1ae:u": 1373860,
+        "r100001ea0:u": 1073018783
+      }
+    },
+    {
+      "round": 4,
+      "width": 24,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 383104763,
+        "instructions:u": 2022867070,
+        "r1af:u": 83958332,
+        "branch-misses:u": 318421,
+        "r1ae:u": 1309630,
+        "r100001ea0:u": 930107596
+      }
+    },
+    {
+      "round": 4,
+      "width": 0,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 230949154,
+        "instructions:u": 1256712656,
+        "r1af:u": 32309165,
+        "branch-misses:u": 197842,
+        "r1ae:u": 2812549,
+        "r100001ea0:u": 494341161
+      }
+    },
+    {
+      "round": 5,
+      "width": 0,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 230002894,
+        "instructions:u": 1256712657,
+        "r1af:u": 32430812,
+        "branch-misses:u": 171433,
+        "r1ae:u": 2859618,
+        "r100001ea0:u": 494771357
+      }
+    },
+    {
+      "round": 5,
+      "width": 24,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 378281516,
+        "instructions:u": 2022867070,
+        "r1af:u": 83923131,
+        "branch-misses:u": 163284,
+        "r1ae:u": 1329981,
+        "r100001ea0:u": 929264689
+      }
+    },
+    {
+      "round": 5,
+      "width": 28,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 422311409,
+        "instructions:u": 2145451775,
+        "r1af:u": 109093129,
+        "branch-misses:u": 515056,
+        "r1ae:u": 1374024,
+        "r100001ea0:u": 1076983048
+      }
+    },
+    {
+      "round": 5,
+      "width": 32,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 436802862,
+        "instructions:u": 2268036484,
+        "r1af:u": 110506199,
+        "branch-misses:u": 193635,
+        "r1ae:u": 1586776,
+        "r100001ea0:u": 1141691511
+      }
+    },
+    {
+      "round": 5,
+      "width": 24,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 378762836,
+        "instructions:u": 2022867069,
+        "r1af:u": 84295897,
+        "branch-misses:u": 171555,
+        "r1ae:u": 1095723,
+        "r100001ea0:u": 929988985
+      }
+    },
+    {
+      "round": 5,
+      "width": 28,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 408505222,
+        "instructions:u": 2145451775,
+        "r1af:u": 105733165,
+        "branch-misses:u": 200271,
+        "r1ae:u": 1121141,
+        "r100001ea0:u": 1041599364
+      }
+    },
+    {
+      "round": 5,
+      "width": 32,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 433148538,
+        "instructions:u": 2268036485,
+        "r1af:u": 106009254,
+        "branch-misses:u": 171185,
+        "r1ae:u": 1442451,
+        "r100001ea0:u": 1104186981
+      }
+    },
+    {
+      "round": 5,
+      "width": 24,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 384172506,
+        "instructions:u": 2022867067,
+        "r1af:u": 90379287,
+        "branch-misses:u": 171538,
+        "r1ae:u": 749174,
+        "r100001ea0:u": 975295956
+      }
+    },
+    {
+      "round": 5,
+      "width": 28,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 412724543,
+        "instructions:u": 2145451909,
+        "r1af:u": 110790566,
+        "branch-misses:u": 181444,
+        "r1ae:u": 964759,
+        "r100001ea0:u": 1079634562
+      }
+    },
+    {
+      "round": 5,
+      "width": 32,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 435659668,
+        "instructions:u": 2268036483,
+        "r1af:u": 109143820,
+        "branch-misses:u": 171301,
+        "r1ae:u": 2000346,
+        "r100001ea0:u": 1132277669
+      }
+    },
+    {
+      "round": 5,
+      "width": 24,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 391337247,
+        "instructions:u": 2022867068,
+        "r1af:u": 96736674,
+        "branch-misses:u": 200521,
+        "r1ae:u": 697433,
+        "r100001ea0:u": 1025994543
+      }
+    },
+    {
+      "round": 5,
+      "width": 28,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 415929426,
+        "instructions:u": 2145451773,
+        "r1af:u": 114143765,
+        "branch-misses:u": 190954,
+        "r1ae:u": 601857,
+        "r100001ea0:u": 1104379209
+      }
+    },
+    {
+      "round": 5,
+      "width": 32,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 442260521,
+        "instructions:u": 2268036483,
+        "r1af:u": 113422273,
+        "branch-misses:u": 298426,
+        "r1ae:u": 1118477,
+        "r100001ea0:u": 1169723555
+      }
+    },
+    {
+      "round": 5,
+      "width": 24,
+      "depth": 18,
+      "counts": {
+        "cycles:u": 393962542,
+        "instructions:u": 2022867068,
+        "r1af:u": 100267008,
+        "branch-misses:u": 171200,
+        "r1ae:u": 896230,
+        "r100001ea0:u": 1055139977
+      }
+    },
+    {
+      "round": 5,
+      "width": 24,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 400215368,
+        "instructions:u": 2022867068,
+        "r1af:u": 105836572,
+        "branch-misses:u": 167358,
+        "r1ae:u": 1175273,
+        "r100001ea0:u": 1099962660
+      }
+    },
+    {
+      "round": 5,
+      "width": 28,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 428618080,
+        "instructions:u": 2145451776,
+        "r1af:u": 120255286,
+        "branch-misses:u": 391777,
+        "r1ae:u": 1346943,
+        "r100001ea0:u": 1159911410
+      }
+    },
+    {
+      "round": 5,
+      "width": 32,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 443992088,
+        "instructions:u": 2268036514,
+        "r1af:u": 118914679,
+        "branch-misses:u": 171449,
+        "r1ae:u": 2177023,
+        "r100001ea0:u": 1209288744
+      }
+    },
+    {
+      "round": 5,
+      "width": 24,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 412570444,
+        "instructions:u": 2022867067,
+        "r1af:u": 113062597,
+        "branch-misses:u": 365254,
+        "r1ae:u": 1546304,
+        "r100001ea0:u": 1163953110
+      }
+    },
+    {
+      "round": 5,
+      "width": 28,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 433806508,
+        "instructions:u": 2145451776,
+        "r1af:u": 129512428,
+        "branch-misses:u": 253955,
+        "r1ae:u": 2111764,
+        "r100001ea0:u": 1234572451
+      }
+    },
+    {
+      "round": 5,
+      "width": 32,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 449640990,
+        "instructions:u": 2268036482,
+        "r1af:u": 123592119,
+        "branch-misses:u": 171611,
+        "r1ae:u": 3632550,
+        "r100001ea0:u": 1254225296
+      }
+    },
+    {
+      "round": 5,
+      "width": 24,
+      "depth": 23,
+      "counts": {
+        "cycles:u": 417097178,
+        "instructions:u": 2022867066,
+        "r1af:u": 117781122,
+        "branch-misses:u": 365388,
+        "r1ae:u": 1763196,
+        "r100001ea0:u": 1202309845
+      }
+    },
+    {
+      "round": 5,
+      "width": 28,
+      "depth": 24,
+      "counts": {
+        "cycles:u": 447190059,
+        "instructions:u": 2145451775,
+        "r1af:u": 139923591,
+        "branch-misses:u": 337318,
+        "r1ae:u": 3676421,
+        "r100001ea0:u": 1323305858
+      }
+    },
+    {
+      "round": 5,
+      "width": 32,
+      "depth": 24,
+      "counts": {
+        "cycles:u": 461909210,
+        "instructions:u": 2268036485,
+        "r1af:u": 134994006,
+        "branch-misses:u": 171317,
+        "r1ae:u": 6381167,
+        "r100001ea0:u": 1353910296
+      }
+    },
+    {
+      "round": 5,
+      "width": 28,
+      "depth": 26,
+      "counts": {
+        "cycles:u": 457356479,
+        "instructions:u": 2145451775,
+        "r1af:u": 150170793,
+        "branch-misses:u": 351362,
+        "r1ae:u": 3385683,
+        "r100001ea0:u": 1403682457
+      }
+    },
+    {
+      "round": 5,
+      "width": 32,
+      "depth": 26,
+      "counts": {
+        "cycles:u": 476507636,
+        "instructions:u": 2268036484,
+        "r1af:u": 148750516,
+        "branch-misses:u": 208889,
+        "r1ae:u": 7195741,
+        "r100001ea0:u": 1464026624
+      }
+    },
+    {
+      "round": 5,
+      "width": 28,
+      "depth": 27,
+      "counts": {
+        "cycles:u": 462438784,
+        "instructions:u": 2145451774,
+        "r1af:u": 156575567,
+        "branch-misses:u": 286916,
+        "r1ae:u": 3599409,
+        "r100001ea0:u": 1455682849
+      }
+    },
+    {
+      "round": 5,
+      "width": 32,
+      "depth": 28,
+      "counts": {
+        "cycles:u": 488017054,
+        "instructions:u": 2268036483,
+        "r1af:u": 161493642,
+        "branch-misses:u": 171342,
+        "r1ae:u": 8017796,
+        "r100001ea0:u": 1564468581
+      }
+    },
+    {
+      "round": 5,
+      "width": 32,
+      "depth": 30,
+      "counts": {
+        "cycles:u": 501564783,
+        "instructions:u": 2268036481,
+        "r1af:u": 174168269,
+        "branch-misses:u": 200516,
+        "r1ae:u": 8138892,
+        "r100001ea0:u": 1665218834
+      }
+    },
+    {
+      "round": 5,
+      "width": 32,
+      "depth": 31,
+      "counts": {
+        "cycles:u": 508660130,
+        "instructions:u": 2268036482,
+        "r1af:u": 181001602,
+        "branch-misses:u": 200486,
+        "r1ae:u": 8721351,
+        "r100001ea0:u": 1725759469
+      }
+    },
+    {
+      "round": 6,
+      "width": 32,
+      "depth": 31,
+      "counts": {
+        "cycles:u": 508182001,
+        "instructions:u": 2268036485,
+        "r1af:u": 180963104,
+        "branch-misses:u": 185496,
+        "r1ae:u": 8686926,
+        "r100001ea0:u": 1725037786
+      }
+    },
+    {
+      "round": 6,
+      "width": 32,
+      "depth": 30,
+      "counts": {
+        "cycles:u": 503918231,
+        "instructions:u": 2268036482,
+        "r1af:u": 174166186,
+        "branch-misses:u": 298246,
+        "r1ae:u": 8244098,
+        "r100001ea0:u": 1666926921
+      }
+    },
+    {
+      "round": 6,
+      "width": 32,
+      "depth": 28,
+      "counts": {
+        "cycles:u": 488949991,
+        "instructions:u": 2268036484,
+        "r1af:u": 162911293,
+        "branch-misses:u": 171293,
+        "r1ae:u": 7358464,
+        "r100001ea0:u": 1571942842
+      }
+    },
+    {
+      "round": 6,
+      "width": 28,
+      "depth": 27,
+      "counts": {
+        "cycles:u": 458914170,
+        "instructions:u": 2145451777,
+        "r1af:u": 156962850,
+        "branch-misses:u": 171250,
+        "r1ae:u": 3608042,
+        "r100001ea0:u": 1455989020
+      }
+    },
+    {
+      "round": 6,
+      "width": 32,
+      "depth": 26,
+      "counts": {
+        "cycles:u": 475568357,
+        "instructions:u": 2268036484,
+        "r1af:u": 148786247,
+        "branch-misses:u": 171380,
+        "r1ae:u": 7191691,
+        "r100001ea0:u": 1463513557
+      }
+    },
+    {
+      "round": 6,
+      "width": 28,
+      "depth": 26,
+      "counts": {
+        "cycles:u": 455372246,
+        "instructions:u": 2145451775,
+        "r1af:u": 150019390,
+        "branch-misses:u": 311959,
+        "r1ae:u": 3619918,
+        "r100001ea0:u": 1402356563
+      }
+    },
+    {
+      "round": 6,
+      "width": 32,
+      "depth": 24,
+      "counts": {
+        "cycles:u": 463981417,
+        "instructions:u": 2268036482,
+        "r1af:u": 134852020,
+        "branch-misses:u": 252173,
+        "r1ae:u": 6434281,
+        "r100001ea0:u": 1354875630
+      }
+    },
+    {
+      "round": 6,
+      "width": 28,
+      "depth": 24,
+      "counts": {
+        "cycles:u": 448500177,
+        "instructions:u": 2145451777,
+        "r1af:u": 139268283,
+        "branch-misses:u": 430563,
+        "r1ae:u": 2902990,
+        "r100001ea0:u": 1313898874
+      }
+    },
+    {
+      "round": 6,
+      "width": 24,
+      "depth": 23,
+      "counts": {
+        "cycles:u": 411963618,
+        "instructions:u": 2022867068,
+        "r1af:u": 117949956,
+        "branch-misses:u": 171179,
+        "r1ae:u": 1742780,
+        "r100001ea0:u": 1200931093
+      }
+    },
+    {
+      "round": 6,
+      "width": 32,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 449491231,
+        "instructions:u": 2268036486,
+        "r1af:u": 123505769,
+        "branch-misses:u": 171688,
+        "r1ae:u": 3592895,
+        "r100001ea0:u": 1253033749
+      }
+    },
+    {
+      "round": 6,
+      "width": 28,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 431540685,
+        "instructions:u": 2145451776,
+        "r1af:u": 129474816,
+        "branch-misses:u": 181282,
+        "r1ae:u": 2128770,
+        "r100001ea0:u": 1232721099
+      }
+    },
+    {
+      "round": 6,
+      "width": 24,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 410277445,
+        "instructions:u": 2022867067,
+        "r1af:u": 112703903,
+        "branch-misses:u": 298552,
+        "r1ae:u": 1490079,
+        "r100001ea0:u": 1158691359
+      }
+    },
+    {
+      "round": 6,
+      "width": 32,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 443947578,
+        "instructions:u": 2268036483,
+        "r1af:u": 118812406,
+        "branch-misses:u": 171426,
+        "r1ae:u": 2177649,
+        "r100001ea0:u": 1209015111
+      }
+    },
+    {
+      "round": 6,
+      "width": 28,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 426535944,
+        "instructions:u": 2145451775,
+        "r1af:u": 121071629,
+        "branch-misses:u": 298269,
+        "r1ae:u": 1229757,
+        "r100001ea0:u": 1172614176
+      }
+    },
+    {
+      "round": 6,
+      "width": 24,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 408877990,
+        "instructions:u": 2022867068,
+        "r1af:u": 105562908,
+        "branch-misses:u": 520524,
+        "r1ae:u": 1140143,
+        "r100001ea0:u": 1101606590
+      }
+    },
+    {
+      "round": 6,
+      "width": 24,
+      "depth": 18,
+      "counts": {
+        "cycles:u": 407089984,
+        "instructions:u": 2022867069,
+        "r1af:u": 98876814,
+        "branch-misses:u": 677273,
+        "r1ae:u": 836998,
+        "r100001ea0:u": 1049524714
+      }
+    },
+    {
+      "round": 6,
+      "width": 32,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 440462909,
+        "instructions:u": 2268036484,
+        "r1af:u": 113744690,
+        "branch-misses:u": 232842,
+        "r1ae:u": 1121005,
+        "r100001ea0:u": 1162034147
+      }
+    },
+    {
+      "round": 6,
+      "width": 28,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 415554166,
+        "instructions:u": 2145451775,
+        "r1af:u": 114074306,
+        "branch-misses:u": 181103,
+        "r1ae:u": 603073,
+        "r100001ea0:u": 1103726621
+      }
+    },
+    {
+      "round": 6,
+      "width": 24,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 396202768,
+        "instructions:u": 2022867069,
+        "r1af:u": 96656892,
+        "branch-misses:u": 351772,
+        "r1ae:u": 683840,
+        "r100001ea0:u": 1029888077
+      }
+    },
+    {
+      "round": 6,
+      "width": 32,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 437351843,
+        "instructions:u": 2268036505,
+        "r1af:u": 109185639,
+        "branch-misses:u": 252661,
+        "r1ae:u": 1327316,
+        "r100001ea0:u": 1134335930
+      }
+    },
+    {
+      "round": 6,
+      "width": 28,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 422072441,
+        "instructions:u": 2145451777,
+        "r1af:u": 109929198,
+        "branch-misses:u": 460111,
+        "r1ae:u": 830613,
+        "r100001ea0:u": 1075949425
+      }
+    },
+    {
+      "round": 6,
+      "width": 24,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 395102475,
+        "instructions:u": 2022867067,
+        "r1af:u": 89382914,
+        "branch-misses:u": 478670,
+        "r1ae:u": 3087615,
+        "r100001ea0:u": 992948444
+      }
+    },
+    {
+      "round": 6,
+      "width": 32,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 435882407,
+        "instructions:u": 2268036483,
+        "r1af:u": 106304153,
+        "branch-misses:u": 298202,
+        "r1ae:u": 1437008,
+        "r100001ea0:u": 1118546394
+      }
+    },
+    {
+      "round": 6,
+      "width": 28,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 414124309,
+        "instructions:u": 2145451778,
+        "r1af:u": 106632019,
+        "branch-misses:u": 332271,
+        "r1ae:u": 1109961,
+        "r100001ea0:u": 1051864952
+      }
+    },
+    {
+      "round": 6,
+      "width": 24,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 379077726,
+        "instructions:u": 2022867066,
+        "r1af:u": 84456956,
+        "branch-misses:u": 181518,
+        "r1ae:u": 1053782,
+        "r100001ea0:u": 930940252
+      }
+    },
+    {
+      "round": 6,
+      "width": 32,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 436069797,
+        "instructions:u": 2268036482,
+        "r1af:u": 109930011,
+        "branch-misses:u": 173665,
+        "r1ae:u": 1658113,
+        "r100001ea0:u": 1137195781
+      }
+    },
+    {
+      "round": 6,
+      "width": 28,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 411995772,
+        "instructions:u": 2145451775,
+        "r1af:u": 109584798,
+        "branch-misses:u": 171509,
+        "r1ae:u": 1387878,
+        "r100001ea0:u": 1073861129
+      }
+    },
+    {
+      "round": 6,
+      "width": 24,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 386534530,
+        "instructions:u": 2022867064,
+        "r1af:u": 82363393,
+        "branch-misses:u": 369059,
+        "r1ae:u": 1296908,
+        "r100001ea0:u": 919116042
+      }
+    },
+    {
+      "round": 6,
+      "width": 0,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 231145453,
+        "instructions:u": 1256712656,
+        "r1af:u": 32232720,
+        "branch-misses:u": 202002,
+        "r1ae:u": 2878955,
+        "r100001ea0:u": 494643892
+      }
+    },
+    {
+      "round": 7,
+      "width": 0,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 229583937,
+        "instructions:u": 1256712658,
+        "r1af:u": 32174044,
+        "branch-misses:u": 171629,
+        "r1ae:u": 2804376,
+        "r100001ea0:u": 491896359
+      }
+    },
+    {
+      "round": 7,
+      "width": 24,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 378552494,
+        "instructions:u": 2022867085,
+        "r1af:u": 83991658,
+        "branch-misses:u": 171337,
+        "r1ae:u": 1316473,
+        "r100001ea0:u": 929779190
+      }
+    },
+    {
+      "round": 7,
+      "width": 28,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 416585603,
+        "instructions:u": 2145451773,
+        "r1af:u": 107985506,
+        "branch-misses:u": 299484,
+        "r1ae:u": 1363676,
+        "r100001ea0:u": 1057182136
+      }
+    },
+    {
+      "round": 7,
+      "width": 32,
+      "depth": 0,
+      "counts": {
+        "cycles:u": 438504548,
+        "instructions:u": 2268036481,
+        "r1af:u": 109579158,
+        "branch-misses:u": 235898,
+        "r1ae:u": 2348644,
+        "r100001ea0:u": 1146001016
+      }
+    },
+    {
+      "round": 7,
+      "width": 24,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 378571912,
+        "instructions:u": 2022867068,
+        "r1af:u": 84288837,
+        "branch-misses:u": 171774,
+        "r1ae:u": 1058918,
+        "r100001ea0:u": 929118156
+      }
+    },
+    {
+      "round": 7,
+      "width": 28,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 419447464,
+        "instructions:u": 2145451776,
+        "r1af:u": 104562342,
+        "branch-misses:u": 536264,
+        "r1ae:u": 1114284,
+        "r100001ea0:u": 1039377296
+      }
+    },
+    {
+      "round": 7,
+      "width": 32,
+      "depth": 8,
+      "counts": {
+        "cycles:u": 434656608,
+        "instructions:u": 2268036485,
+        "r1af:u": 106436817,
+        "branch-misses:u": 230789,
+        "r1ae:u": 1602541,
+        "r100001ea0:u": 1108865749
+      }
+    },
+    {
+      "round": 7,
+      "width": 24,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 384475116,
+        "instructions:u": 2022867068,
+        "r1af:u": 89655138,
+        "branch-misses:u": 171523,
+        "r1ae:u": 743584,
+        "r100001ea0:u": 967442638
+      }
+    },
+    {
+      "round": 7,
+      "width": 28,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 415110156,
+        "instructions:u": 2145451777,
+        "r1af:u": 110323516,
+        "branch-misses:u": 299043,
+        "r1ae:u": 821044,
+        "r100001ea0:u": 1075780129
+      }
+    },
+    {
+      "round": 7,
+      "width": 32,
+      "depth": 12,
+      "counts": {
+        "cycles:u": 435507628,
+        "instructions:u": 2268036483,
+        "r1af:u": 109619681,
+        "branch-misses:u": 190621,
+        "r1ae:u": 1473244,
+        "r100001ea0:u": 1133162684
+      }
+    },
+    {
+      "round": 7,
+      "width": 24,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 393306981,
+        "instructions:u": 2022867068,
+        "r1af:u": 95765850,
+        "branch-misses:u": 286849,
+        "r1ae:u": 698174,
+        "r100001ea0:u": 1019816680
+      }
+    },
+    {
+      "round": 7,
+      "width": 28,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 417735578,
+        "instructions:u": 2145451776,
+        "r1af:u": 113965412,
+        "branch-misses:u": 253154,
+        "r1ae:u": 600654,
+        "r100001ea0:u": 1104065537
+      }
+    },
+    {
+      "round": 7,
+      "width": 32,
+      "depth": 16,
+      "counts": {
+        "cycles:u": 440084492,
+        "instructions:u": 2268036484,
+        "r1af:u": 113777961,
+        "branch-misses:u": 221414,
+        "r1ae:u": 1170640,
+        "r100001ea0:u": 1164056210
+      }
+    },
+    {
+      "round": 7,
+      "width": 24,
+      "depth": 18,
+      "counts": {
+        "cycles:u": 393978402,
+        "instructions:u": 2022867069,
+        "r1af:u": 100235797,
+        "branch-misses:u": 171428,
+        "r1ae:u": 899059,
+        "r100001ea0:u": 1054977996
+      }
+    },
+    {
+      "round": 7,
+      "width": 24,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 403748845,
+        "instructions:u": 2022867067,
+        "r1af:u": 109709459,
+        "branch-misses:u": 171987,
+        "r1ae:u": 1367387,
+        "r100001ea0:u": 1133826586
+      }
+    },
+    {
+      "round": 7,
+      "width": 28,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 422305933,
+        "instructions:u": 2145451777,
+        "r1af:u": 120621130,
+        "branch-misses:u": 171516,
+        "r1ae:u": 1434864,
+        "r100001ea0:u": 1159247246
+      }
+    },
+    {
+      "round": 7,
+      "width": 32,
+      "depth": 20,
+      "counts": {
+        "cycles:u": 447527522,
+        "instructions:u": 2268036483,
+        "r1af:u": 118310689,
+        "branch-misses:u": 298501,
+        "r1ae:u": 2139422,
+        "r100001ea0:u": 1212387770
+      }
+    },
+    {
+      "round": 7,
+      "width": 24,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 412197297,
+        "instructions:u": 2022867068,
+        "r1af:u": 112506797,
+        "branch-misses:u": 364029,
+        "r1ae:u": 1498556,
+        "r100001ea0:u": 1157604772
+      }
+    },
+    {
+      "round": 7,
+      "width": 28,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 436507982,
+        "instructions:u": 2145451776,
+        "r1af:u": 129222035,
+        "branch-misses:u": 349070,
+        "r1ae:u": 2112523,
+        "r100001ea0:u": 1234347091
+      }
+    },
+    {
+      "round": 7,
+      "width": 32,
+      "depth": 22,
+      "counts": {
+        "cycles:u": 455027599,
+        "instructions:u": 2268036486,
+        "r1af:u": 123444631,
+        "branch-misses:u": 373933,
+        "r1ae:u": 3653982,
+        "r100001ea0:u": 1256206285
+      }
+    },
+    {
+      "round": 7,
+      "width": 24,
+      "depth": 23,
+      "counts": {
+        "cycles:u": 412399679,
+        "instructions:u": 2022867084,
+        "r1af:u": 117878476,
+        "branch-misses:u": 189890,
+        "r1ae:u": 1745708,
+        "r100001ea0:u": 1200211579
+      }
+    },
+    {
+      "round": 7,
+      "width": 28,
+      "depth": 24,
+      "counts": {
+        "cycles:u": 441748821,
+        "instructions:u": 2145451772,
+        "r1af:u": 139892506,
+        "branch-misses:u": 171379,
+        "r1ae:u": 2851719,
+        "r100001ea0:u": 1317114695
+      }
+    },
+    {
+      "round": 7,
+      "width": 32,
+      "depth": 24,
+      "counts": {
+        "cycles:u": 467125920,
+        "instructions:u": 2268036486,
+        "r1af:u": 134606831,
+        "branch-misses:u": 359804,
+        "r1ae:u": 6388480,
+        "r100001ea0:u": 1359141558
+      }
+    },
+    {
+      "round": 7,
+      "width": 28,
+      "depth": 26,
+      "counts": {
+        "cycles:u": 456153918,
+        "instructions:u": 2145451777,
+        "r1af:u": 151580600,
+        "branch-misses:u": 266629,
+        "r1ae:u": 3231925,
+        "r100001ea0:u": 1413632008
+      }
+    },
+    {
+      "round": 7,
+      "width": 32,
+      "depth": 26,
+      "counts": {
+        "cycles:u": 477630081,
+        "instructions:u": 2268036486,
+        "r1af:u": 148621902,
+        "branch-misses:u": 254586,
+        "r1ae:u": 7119874,
+        "r100001ea0:u": 1465677446
+      }
+    },
+    {
+      "round": 7,
+      "width": 28,
+      "depth": 27,
+      "counts": {
+        "cycles:u": 463973872,
+        "instructions:u": 2145451775,
+        "r1af:u": 156435313,
+        "branch-misses:u": 365713,
+        "r1ae:u": 3356362,
+        "r100001ea0:u": 1452370445
+      }
+    },
+    {
+      "round": 7,
+      "width": 32,
+      "depth": 28,
+      "counts": {
+        "cycles:u": 488131969,
+        "instructions:u": 2268036486,
+        "r1af:u": 161523608,
+        "branch-misses:u": 171251,
+        "r1ae:u": 8000727,
+        "r100001ea0:u": 1564795539
+      }
+    },
+    {
+      "round": 7,
+      "width": 32,
+      "depth": 30,
+      "counts": {
+        "cycles:u": 503956403,
+        "instructions:u": 2268036484,
+        "r1af:u": 173898428,
+        "branch-misses:u": 298567,
+        "r1ae:u": 8258093,
+        "r100001ea0:u": 1664590108
+      }
+    },
+    {
+      "round": 7,
+      "width": 32,
+      "depth": 31,
+      "counts": {
+        "cycles:u": 509427735,
+        "instructions:u": 2268036484,
+        "r1af:u": 182080471,
+        "branch-misses:u": 190523,
+        "r1ae:u": 8789703,
+        "r100001ea0:u": 1734381075
+      }
+    }
+  ]
+}
