@@ -1,0 +1,7 @@
+<article>
+	<header class="article-heading">
+		<time datetime="{{ include.post.date | date: '%Y-%m-%d' }}">{{ include.post.date | date: '%Y-%m-%d' }}</time>
+		<h1>{% if include.link_title %}<a href="{{ include.post.url | relative_url }}">{{ include.post.title | escape }}</a>{% else %}{{ include.post.title | escape }}{% endif %}</h1>
+	</header>
+	{{ include.body }}
+</article>

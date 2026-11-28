@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="color-scheme" content="light dark">
+	<title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+	<link rel="stylesheet" href="{{ '/assets/blog.css' | relative_url }}">
+	<link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }}" href="{{ '/feed.xml' | relative_url }}">
+</head>
+<body>
+	<a class="skip-link" href="#content">Skip to content</a>
+	<header class="masthead">
+		<a class="site-title" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+		<nav aria-label="Site">
+			<a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+			<a href="{{ site.github_profile | escape }}">GitHub</a>
+			<a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+		</nav>
+	</header>
+	<div class="columns">
+		<aside class="archive">
+			<nav aria-labelledby="archive-title">
+				<h2 id="archive-title">Articles</h2>
+				{% if site.posts.size > 0 %}
+				<ul>
+					{% for post in site.posts %}
+					<li>
+						<time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%Y-%m-%d' }}</time>
+						<a href="{{ post.url | relative_url }}"{% if post.url == page.url %} aria-current="page"{% endif %}>{{ post.title | escape }}</a>
+					</li>
+					{% endfor %}
+				</ul>
+				{% else %}
+				<p>No articles yet.</p>
+				{% endif %}
+			</nav>
+		</aside>
+		<main id="content" tabindex="-1">
+			{{ content }}
+		</main>
+	</div>
+</body>
+</html>

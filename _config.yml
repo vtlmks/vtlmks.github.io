@@ -1,0 +1,21 @@
+title: Peter Fors
+description: Notes on C, assembly, and performance.
+url: https://vtlmks.github.io
+github_profile: https://github.com/vtlmks
+lang: en
+theme: null
+future: false
+permalink: /:year/:month/:day/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/

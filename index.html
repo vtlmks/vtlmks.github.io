@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{% assign latest = site.posts.first %}
+{% if latest %}
+	{% include article.html post=latest body=latest.content link_title=true %}
+{% else %}
+	<h1>{{ site.title | escape }}</h1>
+	<p>{{ site.description | escape }}</p>
+{% endif %}
