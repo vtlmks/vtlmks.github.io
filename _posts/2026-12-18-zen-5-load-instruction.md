@@ -8,15 +8,19 @@ On a Ryzen 9 9950X3D, a streaming loop could more than double the time taken by 
 
 The [original investigation]({{ '/2026/11/29/zen-5-memory-dependency-state/' | relative_url }}) measured two performance regimes in simdutf's AVX2 conversion from UTF-16LE to UTF-8. In the slow regime, some input loads took over 50 cycles from IBS tagging to completion despite hitting L1D. A store drain before each call left the penalty largely intact. A brief entry into C1 cleared it in all 26 verified trials.
 
-## A commented-out fast path in simdutf
+## Testing fixed output offsets in simdutf
 
-The Haswell implementation of `convert_utf16le_to_utf8` in [simdutf 9.5.0](https://github.com/simdutf/simdutf/releases/tag/v9.5.0) already contains a fast path for blocks of 16 code units that each produce three UTF-8 bytes. The entire branch is inside a comment. Removing the two comment delimiters reduced the median time for a 4 KiB CJK conversion from **288.9 to 209.1 ns** before training, a **38.2% increase in throughput**. The same change took the number of placement-specific slowdowns after training from **51 of 60 to zero**.
+The Haswell implementation of `convert_utf16le_to_utf8` in [simdutf 9.5.0](https://github.com/simdutf/simdutf/releases/tag/v9.5.0) includes a disabled fast path for blocks in which all 16 UTF-16 code units encode to three UTF-8 bytes each. Its fixed output offsets make it useful for testing whether the slowdown depends on how the converter calculates store addresses.
+
+A source comment points out that wider registers make this specialization less likely to be useful. A single ASCII space in an otherwise three-byte block is enough to rule it out for all 16 code units. With the specialization enabled, mixed blocks that reach the extra test still need the general packing code.
 
 The input was the sequence `日本語` repeated to fill 2,048 UTF-16 code units, producing 6,144 bytes of UTF-8. After excluding surrogates, the general path uses a mask derived from the input to select four table rows. Each row supplies a shuffle and the number of bytes to advance the output pointer. On this input the number is always 12. The address of the next store still depends on the count loaded from the table.
 
-The commented branch tests whether the mask is zero. In that case it uses two 256-bit shuffles and stores at offsets 0, 12, 24 and 36. The next block starts 48 bytes farther along. Both the packing instructions and the address calculations change.
+The experimental build enables the three-byte path when the mask is zero. In that case it uses two 256-bit shuffles and stores at offsets 0, 12, 24 and 36. The next block starts 48 bytes farther along. Both the packing instructions and the address calculations change.
 
-To separate those changes, a second build retained the four original table-driven shuffles. When the mask was zero, it used the same fixed store offsets and 48-byte advance as the fast path. GCC 16.2.0 generated all four table lookups for the shuffles. The store addresses no longer depended on the lengths in those rows. GCC placed the first store before the branch. With a zero mask in `eax`, execution jumped directly to the second store. The displacements below are in decimal.
+Every full vector in this 4 KiB CJK input qualifies for the fast path. On the Ryzen 9 9950X3D with GCC 16.2.0, enabling it reduced the median time before training from **288.9 to 209.1 ns**, a **38.2% increase in throughput**. In the second-mapping test below, the number of placement-specific slowdowns fell from **51 of 60 to zero**. This experiment measures the case most favorable to the specialization. It does not measure the cost of the extra branch on mixed text or the effect on other processors.
+
+A second build tested fixed offsets while retaining the four original table-driven shuffles. When the mask was zero, it used the same fixed store offsets and 48-byte advance as the fast path. GCC 16.2.0 generated all four table lookups for the shuffles. The store addresses no longer depended on the lengths in those rows. GCC placed the first store before the branch. With a zero mask in `eax`, execution jumped directly to the second store. The displacements below are in decimal.
 
 ```asm
 vmovdqu  [rdx], xmm9
@@ -229,6 +233,6 @@ A [memory dependence predictor](https://www.comp.nus.edu.sg/~tcarlson/pdfs/liu20
 
 The trainer and probe each use disjoint input and output buffers. There is no actual store-to-load dependency between those streams. Equal input and output strides during training still allow the slowdown to appear when the same stream is processed in short calls. The event that creates the persistent state remains unresolved.
 
-For the CJK conversion, the relevant distinction is between a length that happens to equal 12 on every iteration and a store address the processor can calculate without waiting for that length. The fixed-offset build kept the table shuffles and lost the placement-specific penalty. The fast path already present in simdutf also reduced the cost of packing the data. Its benefit was measurable even in the first batch, before the ASCII conversion ran.
+For the CJK conversion, the relevant distinction is between a length that happens to equal 12 on every iteration and a store address the processor can calculate without waiting for that length. The fixed-offset build kept the table shuffles and lost the placement-specific penalty. The separate question of whether to enable the full fast path by default depends on how often entire vectors qualify and what the extra test costs when they do not.
 
 [Reproduction instructions and results by launch]({{ '/assets/zen5-load-ip/reproduction/' | relative_url }}) · [Assembly experiment]({{ '/assets/zen5-load-ip/experiment.zip' | relative_url }}) · [simdutf comparison]({{ '/assets/zen5-load-ip/conversion.zip' | relative_url }})
