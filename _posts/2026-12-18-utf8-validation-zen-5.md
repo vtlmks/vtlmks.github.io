@@ -203,6 +203,8 @@ Reconstructing the path through the loop from the recorded byte offsets explains
 
 The two random inputs in the figure each required full checks on 49 groups. Layout 2 allowed 14 successful 512-byte scans. Layout 20 allowed 21. The latter retired 310 fewer instructions and finished in 190.70 ns instead of 204.05 ns. The lengths of the intervening ASCII runs determined how often the validator could advance by 512 bytes.
 
+When every 256-byte group contains multibyte characters, the validator performs the full UTF-8 checks on every group and never returns to the ASCII loop.
+
 ## Recovering L1 bandwidth after a multibyte sequence
 
 The standalone ASCII test checked 32 KiB in 256.42 cycles, within half a cycle of the 256-cycle minimum for loading the input. A UTF-8 validator can use the same reduction over shorter spans. Testing the result every 512 bytes limits the amount of input it has to revisit when it encounters another multibyte character.
