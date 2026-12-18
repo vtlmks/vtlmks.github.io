@@ -1,0 +1,155 @@
+--- a/utf8_utf16le.h
++++ b/utf8_utf16le.h
+@@ -794,6 +794,33 @@
+ 
+ }
+ 
++// [=]===^=[ ffutf__ascii_256_avx512 ]=============================================[=]
++__attribute__((target("avx512vbmi"), always_inline))
++static inline bool ffutf__ascii_256_avx512(uint8_t *input) {
++	__m512i first = _mm512_loadu_si512(input);
++	__m512i second = _mm512_loadu_si512(input + 64);
++	__m512i third = _mm512_loadu_si512(input + 128);
++	__m512i fourth = _mm512_loadu_si512(input + 192);
++	return !_mm512_movepi8_mask(_mm512_or_si512(_mm512_ternarylogic_epi32(first, second, third, 0xfe), fourth));
++
++}
++
++// [=]===^=[ ffutf__validate_window_avx512 ]======================================[=]
++// Unsigned saturation leaves the sign bit set exactly at and above each lead threshold.
++__attribute__((target("avx512vbmi"), always_inline))
++static inline __m512i ffutf__validate_window_avx512(uint8_t *input, __m512i bytes) {
++	__m512i previous = _mm512_loadu_si512(input - 1);
++	__m512i first = _mm512_subs_epu8(previous, _mm512_set1_epi8(0x40));
++	__m512i second = _mm512_subs_epu8(_mm512_loadu_si512(input - 2), _mm512_set1_epi8(0x60));
++	__m512i third = _mm512_subs_epu8(_mm512_loadu_si512(input - 3), _mm512_set1_epi8(0x70));
++	__m512i bounds = _mm512_permutexvar_epi8(previous, _mm512_loadu_si512(ffutf__second_bounds));
++	__m512i delta = _mm512_sub_epi8(bytes, bounds);
++	__m512i cont = _mm512_andnot_si512(_mm512_slli_epi16(bytes, 1), bytes);
++	__m512i expected = _mm512_ternarylogic_epi64(first, second, third, 0xfe);
++	return _mm512_ternarylogic_epi64(_mm512_xor_si512(cont, expected), delta, first, 0xf8);
++
++}
++
+ // [=]===^=[ ffutf__validate_avx512 ]==============================================[=]
+ __attribute__((target("avx512vbmi")))
+ static bool ffutf__validate_avx512(uint8_t *input, size_t len) {
+@@ -807,12 +834,7 @@
+ 	}
+ 
+ 	for(; len >= 256; input += 256, len -= 256) {
+-		__m512i first = _mm512_loadu_si512(input);
+-		__m512i second = _mm512_loadu_si512(input + 64);
+-		__m512i third = _mm512_loadu_si512(input + 128);
+-		__m512i fourth = _mm512_loadu_si512(input + 192);
+-
+-		if(_mm512_movepi8_mask(_mm512_or_si512(_mm512_ternarylogic_epi32(first, second, third, 0xfe), fourth))) {
++		if(!ffutf__ascii_256_avx512(input)) {
+ 			break;
+ 
+ 		}
+@@ -903,39 +925,77 @@
+ 		input += 64;
+ 		len -= 64;
+ 
+-		if(len >= 64) {
+-			// Unsigned saturation leaves the sign bit set exactly at and above each lead threshold.
+-			for(; len >= 64; input += 64, len -= 64) {
+-				__m512i bytes = _mm512_loadu_si512(input);
+-				__m512i previous = _mm512_loadu_si512(input - 1);
+-				__m512i first = _mm512_subs_epu8(previous, _mm512_set1_epi8(0x40));
+-				__m512i second = _mm512_subs_epu8(_mm512_loadu_si512(input - 2), _mm512_set1_epi8(0x60));
+-				__m512i third = _mm512_subs_epu8(_mm512_loadu_si512(input - 3), _mm512_set1_epi8(0x70));
+-				__m512i bounds = _mm512_permutexvar_epi8(previous, _mm512_loadu_si512(ffutf__second_bounds));
+-				__m512i delta = _mm512_sub_epi8(bytes, bounds);
+-				__m512i cont = _mm512_andnot_si512(_mm512_slli_epi16(bytes, 1), bytes);
+-				__m512i expected = _mm512_ternarylogic_epi64(first, second, third, 0xfe);
+-				__m512i bad = _mm512_ternarylogic_epi64(_mm512_xor_si512(cont, expected), delta, first, 0xf8);
+-
+-				if(_mm512_movepi8_mask(bad)) {
++		while(len >= 256) {
++			__m512i a = _mm512_loadu_si512(input);
++			__m512i b = _mm512_loadu_si512(input + 64);
++			__m512i c = _mm512_loadu_si512(input + 128);
++			__m512i d = _mm512_loadu_si512(input + 192);
++			__m512i prefix = _mm512_ternarylogic_epi32(a, b, _mm512_loadu_si512(input - 3), 0xfe);
++
++			// Include the three preceding bytes so an unfinished sequence cannot enter the ASCII path.
++			if(!_mm512_movepi8_mask(_mm512_ternarylogic_epi32(prefix, c, d, 0xfe))) {
++				input += 256;
++				len -= 256;
++
++				for(; len >= 512; input += 512, len -= 512) {
++					__m512i even = _mm512_setzero_si512();
++					__m512i odd = _mm512_setzero_si512();
++
++					for(uint32_t i = 0; i < 512; i += 256) {
++						even = _mm512_ternarylogic_epi32(even, _mm512_loadu_si512(input + i), _mm512_loadu_si512(input + i + 64), 0xfe);
++						odd = _mm512_ternarylogic_epi32(odd, _mm512_loadu_si512(input + i + 128), _mm512_loadu_si512(input + i + 192), 0xfe);
++
++					}
++
++					if(_mm512_movepi8_mask(_mm512_or_si512(even, odd))) {
++						break;
++
++					}
++				}
++
++				// The preceding 256 bytes are ASCII, so an overlapping tail cannot hide a split sequence.
++				if(len < 256 && ffutf__ascii_256_avx512(input + len - 256)) {
++					return true;
++
++				}
++			} else {
++				__m512i first = ffutf__validate_window_avx512(input, a);
++				__m512i second = ffutf__validate_window_avx512(input + 64, b);
++				__m512i third = ffutf__validate_window_avx512(input + 128, c);
++				__m512i fourth = ffutf__validate_window_avx512(input + 192, d);
++
++				if(_mm512_movepi8_mask(_mm512_or_si512(_mm512_ternarylogic_epi32(first, second, third, 0xfe), fourth))) {
+ 					return false;
+ 
+ 				}
+-			}
+-
+-			// The bulk loop applies each second-byte bound in the continuation's block.
+-			uint32_t one = input[-1];
+-			uint32_t two = input[-2];
+-			uint32_t three = input[-3];
+-
+-			if(len && one >= 0xc0 && (uint8_t)(input[0] - ffutf__second_bounds[one & 63]) >= 0x80) {
++
++				input += 256;
++				len -= 256;
++
++			}
++		}
++
++		for(; len >= 64; input += 64, len -= 64) {
++			__m512i bad = ffutf__validate_window_avx512(input, _mm512_loadu_si512(input));
++
++			if(_mm512_movepi8_mask(bad)) {
+ 				return false;
+ 
+ 			}
+-
+-			carry = (one >= 0xc0) | ((one >= 0xe0) << 1) | ((one >= 0xf0) << 2) | (two >= 0xe0) | ((two >= 0xf0) << 1) | (three >= 0xf0);
+-
+-		}
++		}
++
++		// The bulk loop applies each second-byte bound in the continuation's block.
++		uint32_t one = input[-1];
++		uint32_t two = input[-2];
++		uint32_t three = input[-3];
++
++		if(len && one >= 0xc0 && (uint8_t)(input[0] - ffutf__second_bounds[one & 63]) >= 0x80) {
++			return false;
++
++		}
++
++		carry = (one >= 0xc0) | ((one >= 0xe0) << 1) | ((one >= 0xf0) << 2) | (two >= 0xe0) | ((two >= 0xf0) << 1) | (three >= 0xf0);
++
+ 	}
+ 
+ 	if(len) {
